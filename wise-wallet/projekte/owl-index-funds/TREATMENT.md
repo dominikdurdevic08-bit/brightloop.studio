@@ -1,0 +1,3 @@
+# owl-index-funds: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Max in a suit (the stock picker) with money bags loses to a boring jar with a trophy. Penny buys the whole market in a basket. Index fund and S&P 500 shown as 500 dots. 79% of 100 fund squares turn red (SPIVA 2025). Fees eat the coin pile (minor section). Low-cost price tag. One building falls, the rest carry on. Bogle's haystack quote. Ending: boring often wins.
+Voice: Kokoro am_michael. Scenes are built in index.html from the shared owl helpers.

@@ -1,0 +1,81 @@
+{
+ "projekt": "owl-credit-card",
+ "thema": "Kreditkarte",
+ "youtube_titel": "How Credit Cards REALLY Make Money 💳 #shorts",
+ "geplant": "2026-12-05T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Owl is smart. Owl has shiny credit card."
+  },
+  {
+   "id": "l02",
+   "text": "Owl buys new lamp. Tap. Beep. Done."
+  },
+  {
+   "id": "l03",
+   "text": "But wait. Who pays the shop?"
+  },
+  {
+   "id": "l04",
+   "text": "Card bank pays the shop. But shop does not get all the money."
+  },
+  {
+   "id": "l05",
+   "text": "Shop pays a fee. About two percent. Every single tap."
+  },
+  {
+   "id": "l06",
+   "text": "Most of that fee goes to the bank that gave the card to owl."
+  },
+  {
+   "id": "l07",
+   "text": "That is how bank pays for owl's points and cashback."
+  },
+  {
+   "id": "l08",
+   "text": "End of month. Bill arrives."
+  },
+  {
+   "id": "l09",
+   "text": "Bill says, minimum payment. Small number."
+  },
+  {
+   "id": "l10",
+   "text": "Owl pays only the minimum."
+  },
+  {
+   "id": "l11",
+   "text": "Now the rest costs interest. About twenty two percent a year."
+  },
+  {
+   "id": "l12",
+   "text": "Owl owes five thousand dollars, and keeps paying only the minimum."
+  },
+  {
+   "id": "l13",
+   "text": "Owl pays for nineteen years. Over eight thousand dollars, just interest."
+  },
+  {
+   "id": "l14",
+   "text": "Bank owl is very happy. Little owl is not."
+  },
+  {
+   "id": "l15",
+   "text": "Smart owl pays the full bill every month. No interest. Card works for owl."
+  }
+ ],
+ "quellen_und_fakten": "# Facts used in the owl credit card short\n\n| Claim in the film | Source |\n|---|---|\n| Shops pay a fee on every card payment, \"about 2%\" (typical 1.5–3.5%, Visa/Mastercard avg. interchange ≈ 2.36% in 2025) | NerdWallet, Bankrate merchant fee guides; Merchants Payments Coalition via Aspire: https://www.nerdwallet.com/article/small-business/credit-card-processing-fees , https://www.bankrate.com/credit-cards/business/merchants-guide-to-credit-card-processing-fees/ |\n| Most of that fee (interchange) goes to the bank that issued the card, which funds rewards | standard interchange model (same sources) |\n| Paying the full statement balance on time means no interest (grace period) | standard card terms (US) |\n| Interest \"about 22% a year\": avg. APR on accounts assessed interest 22.15% (May 2026) | Federal Reserve G.19 via FRED TERMCBCCINTNS: https://fred.stlouisfed.org/series/TERMCBCCINTNS |\n| $5,000 at 22% APR, paying only the minimum (interest + 1% of balance, $25 floor) → about 19 years, about $8,100 interest; first minimum $142 | own calculation (amortisation loop), assumptions shown on screen |\n",
+ "titelbild": {
+  "zeile1": "HOW CREDIT CARDS",
+  "zeile2": "REALLY make money",
+  "farbe": "#d8263a",
+  "szene_sekunde": 3.0
+ },
+ "beschreibung": "Your credit card isn't free. Someone pays for every swipe… and sometimes it's YOU. 💳\n\nBanks earn on every purchase (the shop pays a fee) and on interest when you don't pay in full. Paying only the minimum on $5,000 at about 22% APR can take around 19 years and cost about $8,100 in interest.\n\n📊 Sources: Federal Reserve G.19 (average APR on accounts paying interest), typical card fees of 1.5–3.5%. General information, not financial advice.\n\n👇 Do you pay your card in full every month? Yes or no?\n💬 What's the craziest thing you bought on a credit card?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #creditcard #personalfinance #moneytips #debt #financialliteracy #banking"
+}

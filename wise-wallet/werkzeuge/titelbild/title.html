@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Comic;src:url(ComicNeue-Bold.ttf);font-weight:700}
+html,body{margin:0;background:transparent}canvas{display:block}</style></head><body><canvas id=c width=1080 height=1920></canvas>
+<script>
+window.draw = async (l1, l2, col) => {
+  await document.fonts.load('700 40px Comic');
+  const c = document.getElementById('c').getContext('2d'); c.clearRect(0,0,1080,1920);
+  let s = 7; const h = (i) => { const x = Math.sin(i * 12.9898 + s * 78.233) * 43758.5453; return x - Math.floor(x); };
+  c.save(); c.translate(540, 330); c.rotate(-.025);
+  const w = 920, hh = 330, pts = [];
+  for (let i = 0; i < 24; i++) { const a = i / 24; let x, y;
+    if (a < .25) { x = -w/2 + w * a * 4; y = -hh/2; } else if (a < .5) { x = w/2; y = -hh/2 + hh * (a - .25) * 4; } else if (a < .75) { x = w/2 - w * (a - .5) * 4; y = hh/2; } else { x = -w/2; y = hh/2 - hh * (a - .75) * 4; }
+    pts.push([x + (h(i) - .5) * 5, y + (h(i + 50) - .5) * 5]); }
+  // shadow
+  c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x + 14, y + 16) : c.moveTo(x + 14, y + 16)); c.closePath(); c.fillStyle = '#1b1b1b'; c.fill();
+  c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.fillStyle = '#fff6d6'; c.fill(); c.lineWidth = 9; c.strokeStyle = '#1b1b1b'; c.lineJoin = 'round'; c.stroke();
+  c.textAlign = 'center'; c.textBaseline = 'middle';
+  const fit = (t, px, max) => { c.font = `700 ${px}px Comic`; while (c.measureText(t).width > max) { px -= 4; c.font = `700 ${px}px Comic`; } return px; };
+  fit(l1, 112, 840); c.fillStyle = '#1b1b1b'; c.fillText(l1, 0, -62);
+  fit(l2, 96, 840); c.fillStyle = col; c.fillText(l2, 0, 72);
+  // underline scribble
+  c.beginPath(); const uw = Math.min(800, c.measureText(l2).width); c.moveTo(-uw/2, 128); c.quadraticCurveTo(0, 140, uw/2, 122); c.lineWidth = 8; c.strokeStyle = col; c.lineCap = 'round'; c.stroke();
+  c.restore();
+};
+</script></body></html>

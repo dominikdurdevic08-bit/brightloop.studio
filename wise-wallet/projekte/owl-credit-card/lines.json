@@ -1,0 +1,97 @@
+[
+ {
+  "id": "l01",
+  "text": "Owl is smart. Owl has shiny credit card.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l02",
+  "text": "Owl buys new lamp. Tap. Beep. Done.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "But wait. Who pays the shop?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Card bank pays the shop. But shop does not get all the money.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Shop pays a fee. About two percent. Every single tap.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Shop pays a fee. About 2%. Every single tap."
+ },
+ {
+  "id": "l06",
+  "text": "Most of that fee goes to the bank that gave the card to owl.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "That is how bank pays for owl's points and cashback.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That is how bank pays for owl's points in cashback."
+ },
+ {
+  "id": "l08",
+  "text": "End of month. Bill arrives.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l09",
+  "text": "Bill says, minimum payment. Small number.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l10",
+  "text": "Owl pays only the minimum.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l11",
+  "text": "Now the rest costs interest. About twenty two percent a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Now the rest costs interest. About 22% a year."
+ },
+ {
+  "id": "l12",
+  "text": "Owl owes five thousand dollars, and keeps paying only the minimum.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Owl owes $5,000 and keeps paying only the minimum."
+ },
+ {
+  "id": "l13",
+  "text": "Owl pays for nineteen years. Over eight thousand dollars, just interest.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Owl pays for 19 years. Over $8,000, just interest."
+ },
+ {
+  "id": "l14",
+  "text": "Bank owl is very happy. Little owl is not.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l15",
+  "text": "Smart owl pays the full bill every month. No interest. Card works for owl.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "id": "l01",
+  "text": "This hundred dollar bill is shrinking. Every single year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "This $100 bill is shrinking. Every single year."
+ },
+ {
+  "id": "l02",
+  "text": "Not the paper. What it can buy.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "Today, Max buys ten burgers with it.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Today, Max buys 10 burgers with it."
+ },
+ {
+  "id": "l04",
+  "text": "But prices go up a little every year. That's inflation.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "At three percent a year, the same burgers cost more and more.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "At 3% a year, the same burgers cost more and more."
+ },
+ {
+  "id": "l06",
+  "text": "After ten years, his hundred dollars buys only about seven.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After 10 years, his $100 buys only about 7."
+ },
+ {
+  "id": "l07",
+  "text": "Here's a quick trick. The rule of seventy two.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Here's a quick trick. The rule of 72."
+ },
+ {
+  "id": "l08",
+  "text": "Seventy two divided by three is twenty four.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "72 divided by 3 is 24."
+ },
+ {
+  "id": "l09",
+  "text": "So at three percent, prices will double in about twenty four years.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "So at 3%, prices will double in about 24 years."
+ },
+ {
+  "id": "l10",
+  "text": "Cash under the mattress loses value quietly.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l11",
+  "text": "That's why people save and invest. To grow faster than prices.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l12",
+  "text": "Inflation never sleeps. Your money shouldn't either.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

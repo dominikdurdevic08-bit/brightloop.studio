@@ -1,0 +1,79 @@
+[
+ {
+  "id": "l01",
+  "text": "A surprise four hundred dollar bill. Could you pay it today?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "A surprise $400 bill. Could you pay it today?"
+ },
+ {
+  "id": "l02",
+  "text": "In America, almost four in ten adults could not pay it with cash.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "In America, almost 4 in 10 adults could not pay it with cash."
+ },
+ {
+  "id": "l03",
+  "text": "Meet Max. His car just broke down.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "No savings. So he puts the repair on a credit card.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Now he pays interest on a broken car.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Penny has an emergency fund. A jar only for surprises.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "She pays for the repair. No stress, and no new debt.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Experts often suggest three to six months of expenses.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Experts often suggest 3 to 6 months of expenses."
+ },
+ {
+  "id": "l09",
+  "text": "Sounds like a lot? Start with just twenty dollars a week.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Sounds like a lot? Start with just $20 a week."
+ },
+ {
+  "id": "l10",
+  "text": "After one year, that's over one thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After one year, that's over $1,000."
+ },
+ {
+  "id": "l11",
+  "text": "Keep it in a separate account, so you don't spend it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l12",
+  "text": "An emergency fund turns a crisis into a small problem.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

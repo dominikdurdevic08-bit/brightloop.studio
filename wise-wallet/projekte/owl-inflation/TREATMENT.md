@@ -1,0 +1,3 @@
+# owl-inflation: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Max learns that his $100 bill buys fewer burgers every year (3% inflation, 10 → 7 burgers in 10 years). Penny explains the rule of 72 (prices double in about 24 years at 3%). Max sleeps on cash under a mattress, then a chart shows prices vs. saved and invested money. Ending: "Inflation never sleeps. Your money shouldn't either." Minor turn in the score at the 7-burger moment.
+Voice: Kokoro am_michael. Scenes are built in index.html from the shared owl helpers.

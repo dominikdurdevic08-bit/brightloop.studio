@@ -1,0 +1,75 @@
+[
+ {
+  "id": "l01",
+  "text": "Most people have no idea where their money goes. This simple rule fixes that.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l02",
+  "text": "It's called the fifty thirty twenty rule.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "It's called the 50 30 20 rule."
+ },
+ {
+  "id": "l03",
+  "text": "Penny earns two thousand dollars a month, after tax.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Penny earns $2,000 a month, after tax."
+ },
+ {
+  "id": "l04",
+  "text": "Fifty percent goes to needs. Rent, food, bills. That's one thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "50% goes to needs. Rent, food, bills. That's $1,000."
+ },
+ {
+  "id": "l05",
+  "text": "Thirty percent goes to wants. Games, pizza, fun. Six hundred dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "30% goes to wants. Games, pizza, fun. $600."
+ },
+ {
+  "id": "l06",
+  "text": "Twenty percent goes to her future. Savings, and paying off debt. Four hundred dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "20% goes to her future. Savings, and paying off debt. $400."
+ },
+ {
+  "id": "l07",
+  "text": "Four hundred a month is almost five thousand a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "400 a month is almost 5,000 a year."
+ },
+ {
+  "id": "l08",
+  "text": "Here's the secret: pay your future first, the day you get paid.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l09",
+  "text": "Then spend the rest without guilt.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l10",
+  "text": "The rule was made popular in a book by Elizabeth Warren.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l11",
+  "text": "Needs. Wants. Future. Fifty, thirty, twenty.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Needs. Wants. Future. 50, 30, 20."
+ }
+]

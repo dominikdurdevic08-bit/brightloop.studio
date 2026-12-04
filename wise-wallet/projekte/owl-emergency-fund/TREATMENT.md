@@ -1,0 +1,3 @@
+# owl-emergency-fund: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Hook: a surprise $400 repair bill. 10 small owls, 4 turn grey (Fed SHED data). Max's car breaks down (BANG), his savings jar is empty, the repair goes on the credit card and interest flows to the bank (minor section). Penny pays from her EMERGENCY jar: no stress, no new debt. 3-6 months of expenses, or start with $20 a week ($1,040 in a year). Keep it in a separate, locked jar. CRISIS turns into a small problem.
+Voice: Kokoro am_michael. Scenes are built in index.html from the shared owl helpers.

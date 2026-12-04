@@ -1,0 +1,65 @@
+{
+ "projekt": "owl-credit-score",
+ "thema": "Kredit-Score",
+ "youtube_titel": "One Number Controls Your Money: Credit Score 📊 #shorts",
+ "geplant": "2026-12-07T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "One number decides your loan, your apartment, even your interest rate. Your credit score."
+  },
+  {
+   "id": "l02",
+   "text": "In America, FICO scores go from three hundred to eight hundred fifty."
+  },
+  {
+   "id": "l03",
+   "text": "Five things build it."
+  },
+  {
+   "id": "l04",
+   "text": "The biggest one: paying on time. Thirty five percent."
+  },
+  {
+   "id": "l05",
+   "text": "Next: how much of your limit you use. Thirty percent."
+  },
+  {
+   "id": "l06",
+   "text": "Then, how long you've had credit. Fifteen percent."
+  },
+  {
+   "id": "l07",
+   "text": "New credit, and your mix of credit. Ten percent each."
+  },
+  {
+   "id": "l08",
+   "text": "One late payment can drop it fast."
+  },
+  {
+   "id": "l09",
+   "text": "Tip: try to use less than thirty percent of your card limit."
+  },
+  {
+   "id": "l10",
+   "text": "Pay every bill on time, and your score climbs, slowly."
+  },
+  {
+   "id": "l11",
+   "text": "Good score, lower interest. Bad score, you pay more for almost everything."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: the credit score\n- FICO scores range from 300 to 850.\n- Weights for the general population (myFICO, \"What's in my FICO Scores\"): payment history 35%, amounts owed 30%, length of credit history 15%, new credit 10%, credit mix 10%.\n- Using less than 30% of your limit is common guidance (lower is better).\n- How much a late payment costs depends on the credit file; the 760 → 650 drop is an illustration. The 6% / 14% rates are example numbers.\n",
+ "titelbild": {
+  "zeile1": "1 NUMBER CONTROLS",
+  "zeile2": "your money",
+  "farbe": "#2f6fd6",
+  "szene_sekunde": 3.95
+ },
+ "beschreibung": "One number decides your loan, your apartment and even your interest rate. 📊\n\nYour FICO credit score (300 to 850) is built from 5 things: paying on time 35%, how much you owe 30%, length of credit history 15%, new credit 10%, credit mix 10%. Tip: use less than 30% of your card limit and never miss a payment.\n\n📊 Source: myFICO, \"What's in my FICO Scores\" (US). Rates in the video are examples. Not financial advice.\n\n👇 Did you know payment history counts the most?\n💬 What's one credit score myth you used to believe?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #creditscore #fico #personalfinance #moneytips #credit #financialliteracy"
+}

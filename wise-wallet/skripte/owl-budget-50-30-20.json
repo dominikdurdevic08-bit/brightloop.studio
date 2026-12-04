@@ -1,0 +1,65 @@
+{
+ "projekt": "owl-budget-50-30-20",
+ "thema": "50/30/20-Budget",
+ "youtube_titel": "The Easiest Budget Rule Ever: 50/30/20 💰 #shorts",
+ "geplant": "2026-12-06T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Most people have no idea where their money goes. This simple rule fixes that."
+  },
+  {
+   "id": "l02",
+   "text": "It's called the fifty thirty twenty rule."
+  },
+  {
+   "id": "l03",
+   "text": "Penny earns two thousand dollars a month, after tax."
+  },
+  {
+   "id": "l04",
+   "text": "Fifty percent goes to needs. Rent, food, bills. That's one thousand dollars."
+  },
+  {
+   "id": "l05",
+   "text": "Thirty percent goes to wants. Games, pizza, fun. Six hundred dollars."
+  },
+  {
+   "id": "l06",
+   "text": "Twenty percent goes to her future. Savings, and paying off debt. Four hundred dollars."
+  },
+  {
+   "id": "l07",
+   "text": "Four hundred a month is almost five thousand a year."
+  },
+  {
+   "id": "l08",
+   "text": "Here's the secret: pay your future first, the day you get paid."
+  },
+  {
+   "id": "l09",
+   "text": "Then spend the rest without guilt."
+  },
+  {
+   "id": "l10",
+   "text": "The rule was made popular in a book by Elizabeth Warren."
+  },
+  {
+   "id": "l11",
+   "text": "Needs. Wants. Future. Fifty, thirty, twenty."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: the 50/30/20 budget\n- 50% needs, 30% wants, 20% savings and paying off debt, from after-tax income.\n- Made popular by Elizabeth Warren and Amelia Warren Tyagi, \"All Your Worth: The Ultimate Lifetime Money Plan\" (2005).\n- Example: $2,000 after tax → $1,000 / $600 / $400. $400 × 12 = $4,800 a year (\"almost 5,000\").\n- It is a rule of thumb, not a strict law.\n",
+ "titelbild": {
+  "zeile1": "THE EASIEST",
+  "zeile2": "budget rule: 50/30/20",
+  "farbe": "#2f6fd6",
+  "szene_sekunde": 45.0
+ },
+ "beschreibung": "No idea where your money goes every month? This simple rule fixes that. 💰\n\nThe 50/30/20 rule: 50% for needs (rent, food, bills), 30% for wants (fun!), 20% for your future (savings and paying off debt). Pay your future first, the day you get paid, then spend the rest without guilt.\n\n📊 Made popular by Elizabeth Warren & Amelia Warren Tyagi in \"All Your Worth\" (2005). A rule of thumb, adjust it to your life.\n\n👇 Which part is hardest for you: needs, wants or future?\n💬 Would 50/30/20 work with your income? Why or why not?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #budgeting #503020 #personalfinance #moneytips #saving #financialliteracy"
+}

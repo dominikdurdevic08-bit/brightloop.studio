@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+soxr
+pillow
+kokoro-onnx
+faster-whisper
+av<19

@@ -1,0 +1,69 @@
+{
+ "projekt": "owl-inflation",
+ "thema": "Inflation",
+ "youtube_titel": "Your $100 Is Shrinking Every Year 💸 #shorts",
+ "geplant": "2026-12-05T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "This hundred dollar bill is shrinking. Every single year."
+  },
+  {
+   "id": "l02",
+   "text": "Not the paper. What it can buy."
+  },
+  {
+   "id": "l03",
+   "text": "Today, Max buys ten burgers with it."
+  },
+  {
+   "id": "l04",
+   "text": "But prices go up a little every year. That's inflation."
+  },
+  {
+   "id": "l05",
+   "text": "At three percent a year, the same burgers cost more and more."
+  },
+  {
+   "id": "l06",
+   "text": "After ten years, his hundred dollars buys only about seven."
+  },
+  {
+   "id": "l07",
+   "text": "Here's a quick trick. The rule of seventy two."
+  },
+  {
+   "id": "l08",
+   "text": "Seventy two divided by three is twenty four."
+  },
+  {
+   "id": "l09",
+   "text": "So at three percent, prices will double in about twenty four years."
+  },
+  {
+   "id": "l10",
+   "text": "Cash under the mattress loses value quietly."
+  },
+  {
+   "id": "l11",
+   "text": "That's why people save and invest. To grow faster than prices."
+  },
+  {
+   "id": "l12",
+   "text": "Inflation never sleeps. Your money shouldn't either."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: inflation\n- Example only: a $10 burger with 3% inflation a year costs $10 × 1.03^10 ≈ $13.44 after 10 years, so $100 buys 7 (100 / 13.44 = 7.4).\n- Rule of 72: years to double ≈ 72 / yearly rate. 72 / 3 = 24; check: 1.03^24 ≈ 2.03.\n- The 3% is an example rate, not a forecast. Real inflation changes every year.\n",
+ "titelbild": {
+  "zeile1": "YOUR $100 IS",
+  "zeile2": "SHRINKING every year",
+  "farbe": "#d8263a",
+  "szene_sekunde": 3.0
+ },
+ "beschreibung": "Your $100 bill is shrinking… every single year. Not the paper. What it can buy. 💸\n\nThat's inflation. At 3% a year, 10 burgers today become about 7 burgers in 10 years. Quick trick: the Rule of 72. Divide 72 by the inflation rate to see how fast prices double: at 3%, about 24 years.\n\n📊 3% is an example rate. Real inflation changes every year. Not financial advice.\n\n👇 What got way more expensive for you this year?\n💬 Did you know the Rule of 72 before this video?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #inflation #ruleof72 #personalfinance #moneytips #economics #financialliteracy"
+}

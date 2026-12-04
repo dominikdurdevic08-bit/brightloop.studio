@@ -1,0 +1,65 @@
+[
+ {
+  "id": "l01",
+  "text": "Professional investors get paid millions. Yet most of them lose to a boring fund.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l02",
+  "text": "Max picks stocks all day. Penny just buys the whole market.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "That's an index fund. A tiny piece of hundreds of companies, all at once.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "The S and P five hundred holds about five hundred big American companies.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The S&P 500 holds about 500 big American companies."
+ },
+ {
+  "id": "l05",
+  "text": "In twenty twenty five, seventy nine percent of active large cap funds did worse than it.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "In 2025, 79% of active large-cap funds did worse than it."
+ },
+ {
+  "id": "l06",
+  "text": "Why? Fees. Stock pickers charge more, and every fee eats your return.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Some index funds cost less than zero point one percent a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Some index funds cost less than 0.1% a year."
+ },
+ {
+  "id": "l08",
+  "text": "And if one company fails, hundreds of others carry on.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l09",
+  "text": "As John Bogle said: don't look for the needle in the haystack. Just buy the haystack.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l10",
+  "text": "Boring? Yes. But boring often wins.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

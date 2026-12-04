@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:05,787
+One number decides your loan, your apartment, even your interest rate. Your credit score.
+
+2
+00:00:06,237 --> 00:00:10,628
+In America, FICO scores go from three hundred to eight hundred fifty.
+
+3
+00:00:11,028 --> 00:00:12,264
+Five things build it.
+
+4
+00:00:12,514 --> 00:00:15,617
+The biggest one: paying on time. Thirty five percent.
+
+5
+00:00:15,897 --> 00:00:19,184
+Next: how much of your limit you use. Thirty percent.
+
+6
+00:00:19,464 --> 00:00:22,362
+Then, how long you've had credit. Fifteen percent.
+
+7
+00:00:22,642 --> 00:00:25,829
+New credit, and your mix of credit. Ten percent each.
+
+8
+00:00:26,229 --> 00:00:28,412
+One late payment can drop it fast.
+
+9
+00:00:28,812 --> 00:00:32,214
+Tip: try to use less than thirty percent of your card limit.
+
+10
+00:00:32,564 --> 00:00:35,920
+Pay every bill on time, and your score climbs, slowly.
+
+11
+00:00:36,270 --> 00:00:41,266
+Good score, lower interest. Bad score, you pay more for almost everything.

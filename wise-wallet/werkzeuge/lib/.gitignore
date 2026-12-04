@@ -1,0 +1,3 @@
+node_modules/
+core/tts/kokoro-v1.0.onnx
+__pycache__/

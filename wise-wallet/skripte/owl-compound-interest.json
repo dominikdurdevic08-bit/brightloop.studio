@@ -1,0 +1,77 @@
+{
+ "projekt": "owl-compound-interest",
+ "thema": "Zinseszins",
+ "youtube_titel": "She Saved 3x LESS… and Ended Up RICHER 🤯 #shorts",
+ "geplant": "2026-12-04T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Two owls. Both twenty five years old."
+  },
+  {
+   "id": "l02",
+   "text": "Penny saves two hundred dollars a month. For ten years. Then she stops."
+  },
+  {
+   "id": "l03",
+   "text": "Max waits. He starts ten years later, at thirty five."
+  },
+  {
+   "id": "l04",
+   "text": "Max saves two hundred a month, for thirty years."
+  },
+  {
+   "id": "l05",
+   "text": "Penny put in twenty four thousand dollars."
+  },
+  {
+   "id": "l06",
+   "text": "Max put in seventy two thousand. Three times more."
+  },
+  {
+   "id": "l07",
+   "text": "Both earn seven percent a year. Who has more at sixty five?"
+  },
+  {
+   "id": "l08",
+   "text": "Penny. About two hundred eighty thousand dollars."
+  },
+  {
+   "id": "l09",
+   "text": "Max. About two hundred forty four thousand."
+  },
+  {
+   "id": "l10",
+   "text": "How? Compound interest."
+  },
+  {
+   "id": "l11",
+   "text": "Money makes money. Then that new money makes money too."
+  },
+  {
+   "id": "l12",
+   "text": "Like a snowball rolling down a hill."
+  },
+  {
+   "id": "l13",
+   "text": "Penny's snowball simply rolled ten years longer."
+  },
+  {
+   "id": "l14",
+   "text": "Best time to start was yesterday. Second best time is today."
+  }
+ ],
+ "quellen_und_fakten": "# Numbers in the compound-interest short (own calculation)\n\nAssumptions (shown on screen): $200 per month, 7% yearly return, monthly compounding (0.07/12 per month). This is an example, not a promise. Real returns go up and down.\n\n| | Pays in | Months | Value at 65 |\n|---|---|---|---|\n| Penny: age 25–35, then stops (money keeps growing to 65) | $24,000 | 120 | $34,617 at 35 → **$280,968** at 65 |\n| Max: age 35–65 | $72,000 | 360 | **$243,994** at 65 |\n\nFormula: FV = P · ((1+r)^n − 1) / r, then × (1+r)^m for Penny's 30 years without new payments.\n",
+ "titelbild": {
+  "zeile1": "SHE SAVED 3× LESS",
+  "zeile2": "…but ended up RICHER",
+  "farbe": "#2e9e44",
+  "szene_sekunde": 2.9
+ },
+ "beschreibung": "She saved 3x LESS money than him… and still ended up with MORE. 🤯\n\nPenny saves $200 a month from 25 to 35, then stops. Max starts at 35 and saves for 30 years. The secret is compound interest: money that makes money, which then makes even more money. Like a snowball rolling down a hill.\n\n📊 Example: $200/month, 7% yearly return, monthly compounding. Returns are not guaranteed.\n\n👇 Be honest: are you a Penny or a Max?\n💬 At what age did you start saving (or will you)?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #compoundinterest #personalfinance #moneytips #investing #financialliteracy #saving"
+}

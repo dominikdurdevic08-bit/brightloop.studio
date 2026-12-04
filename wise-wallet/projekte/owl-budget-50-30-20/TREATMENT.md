@@ -1,0 +1,3 @@
+# owl-budget-50-30-20: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Penny's coins fly everywhere until one simple rule appears. A pie chart fills in three steps: needs 50% (rent, food, bills), wants 30% (games, pizza, fun), future 20% (savings, paying off debt), with $2,000 after tax as the example. The jar fills to $4,800 in 12 months. Pay yourself first on payday, then spend the rest without guilt. Source note on the book. No minor section, all upbeat.
+Voice: Kokoro am_michael. Scenes are built in index.html from the shared owl helpers.
