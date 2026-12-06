@@ -1,0 +1,67 @@
+[
+ {
+  "id": "l01",
+  "text": "Pay in four. Zero interest. Sounds free, right? Here's the catch.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay in 4. 0 interest. Sounds free, right? Here's the catch."
+ },
+ {
+  "id": "l02",
+  "text": "Buy now, pay later splits a purchase into four payments, often every two weeks.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Buy now, pay later splits a purchase into 4 payments, often every 2 weeks."
+ },
+ {
+  "id": "l03",
+  "text": "A one hundred sixty dollar gift becomes four payments of forty dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "A $160 gift becomes 4 payments of $40."
+ },
+ {
+  "id": "l04",
+  "text": "It feels small, so Max buys more.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Headphones, shoes, a game. Now he has three plans at once.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Headphones, shoes, a game. Now he has 3 plans at once."
+ },
+ {
+  "id": "l06",
+  "text": "And the payments pile up in the same weeks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Miss one, and many apps charge a late fee.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Some providers report missed payments, and that can hurt your credit score.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l09",
+  "text": "Penny's rule: only use it if you could pay the full price today.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l10",
+  "text": "Then pay in four is a tool, not a trap.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Then pay in 4 is a tool, not a trap."
+ }
+]

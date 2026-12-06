@@ -1,0 +1,61 @@
+{
+ "projekt": "owl-buy-now-pay-later",
+ "thema": "Buy now, pay later",
+ "youtube_titel": "\"Pay in 4\" Sounds Free… Here's the Catch 🛍️ #shorts",
+ "geplant": "2026-12-08T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Pay in four. Zero interest. Sounds free, right? Here's the catch."
+  },
+  {
+   "id": "l02",
+   "text": "Buy now, pay later splits a purchase into four payments, often every two weeks."
+  },
+  {
+   "id": "l03",
+   "text": "A one hundred sixty dollar gift becomes four payments of forty dollars."
+  },
+  {
+   "id": "l04",
+   "text": "It feels small, so Max buys more."
+  },
+  {
+   "id": "l05",
+   "text": "Headphones, shoes, a game. Now he has three plans at once."
+  },
+  {
+   "id": "l06",
+   "text": "And the payments pile up in the same weeks."
+  },
+  {
+   "id": "l07",
+   "text": "Miss one, and many apps charge a late fee."
+  },
+  {
+   "id": "l08",
+   "text": "Some providers report missed payments, and that can hurt your credit score."
+  },
+  {
+   "id": "l09",
+   "text": "Penny's rule: only use it if you could pay the full price today."
+  },
+  {
+   "id": "l10",
+   "text": "Then pay in four is a tool, not a trap."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: buy now, pay later\n- \"Pay in 4\" plans split a purchase into 4 payments, usually every 2 weeks over 6 weeks, often with 0% interest (e.g. Klarna, Afterpay, Affirm, PayPal Pay in 4).\n- Many providers charge late fees; terms differ by provider (CFPB, \"Buy now, pay later\" consumer info).\n- Some providers report payments/missed payments to credit bureaus (e.g. Affirm reports to Experian), which can affect credit scores.\n- $160 = 4 × $40 and 3 plans × $40 = $120 per due date are example numbers.\n",
+ "titelbild": {
+  "zeile1": "PAY IN 4",
+  "zeile2": "the hidden catch",
+  "farbe": "#d8263a",
+  "szene_sekunde": 1.6
+ },
+ "beschreibung": "\"Pay in 4, 0% interest\" sounds free. Here's the catch. 🛍️\n\nBuy now, pay later splits a purchase into 4 payments, often every 2 weeks. $40 feels small, so it's easy to stack plans, and then the payments land in the same weeks. Miss one and many apps charge a late fee; some providers report missed payments, which can hurt your credit. Penny's rule: only use it if you could pay the full price today.\n\n📊 Sources: CFPB consumer info on Buy Now, Pay Later; provider terms (Klarna, Afterpay, Affirm). Amounts are examples. Not financial advice.\n\n👇 Have you ever used pay in 4? Yes / no?\n💬 What's the most you've ever split into payments?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #buynowpaylater #klarna #afterpay #personalfinance #moneytips #financialliteracy"
+}

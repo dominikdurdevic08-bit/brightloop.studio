@@ -1,0 +1,3 @@
+# owl-bonds: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Stocks pile vs. bigger bonds pile ($127T vs $145T, SIFMA). BOND = LOAN: Penny lends $1,000 to a government/company for 10 years, gets $40 a year, $1,000 back + $400. Risk/return bars stocks vs bonds. The twist (minor): seesaw rates up, prices down; new 6% bond vs Penny's 4% bond, price drops to about $853. Held to the end she gets $1,000 back unless default. Ending: 60/40 example mix pie.
+Voice: Kokoro am_michael. Scenes in szenen.js from the shared owl helpers.

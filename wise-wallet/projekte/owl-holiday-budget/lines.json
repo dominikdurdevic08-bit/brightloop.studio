@@ -1,0 +1,64 @@
+[
+ {
+  "id": "l01",
+  "text": "Christmas is coming. Do you know what it will really cost you?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l02",
+  "text": "Max doesn't. He just buys, and swipes his card.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "Gifts, food, decorations, travel. It adds up fast.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Then in January, the bill arrives. With interest.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Penny does it differently. She picks one number first: her holiday budget.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Then she writes a list: every name gets a gift limit.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Six people, fifty dollars each. That's three hundred dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "6 people, $50 each. That's $300."
+ },
+ {
+  "id": "l08",
+  "text": "When a category is empty, she stops spending.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l09",
+  "text": "Pro tip: save a little every month. Six hundred dollars is just fifty a month.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pro tip: save a little every month. $600 is just $50 a month."
+ },
+ {
+  "id": "l10",
+  "text": "Same Christmas. No January debt.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

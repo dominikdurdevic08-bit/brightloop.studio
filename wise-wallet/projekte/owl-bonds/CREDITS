@@ -1,0 +1,5 @@
+Drawings, animation, score and sound effects: made in code for this film. No stock material.
+Font: Comic Neue, The Comic Neue Project Authors, SIL Open Font License 1.1 (fonts/OFL.txt)
+Voice: Kokoro-82M text-to-speech (kokoro-onnx), Apache License 2.0
+Speech check: faster-whisper (MIT), Systran/faster-whisper-base.en (MIT)
+Production tools: Lemo-Opuscar library tools (render, TTS wrapper, sfx), see its LICENSE

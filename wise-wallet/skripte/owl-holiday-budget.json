@@ -1,0 +1,61 @@
+{
+ "projekt": "owl-holiday-budget",
+ "thema": "Weihnachtsbudget",
+ "youtube_titel": "Christmas Will Cost You MORE Than You Think 🎄 #shorts",
+ "geplant": "2026-12-08T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Christmas is coming. Do you know what it will really cost you?"
+  },
+  {
+   "id": "l02",
+   "text": "Max doesn't. He just buys, and swipes his card."
+  },
+  {
+   "id": "l03",
+   "text": "Gifts, food, decorations, travel. It adds up fast."
+  },
+  {
+   "id": "l04",
+   "text": "Then in January, the bill arrives. With interest."
+  },
+  {
+   "id": "l05",
+   "text": "Penny does it differently. She picks one number first: her holiday budget."
+  },
+  {
+   "id": "l06",
+   "text": "Then she writes a list: every name gets a gift limit."
+  },
+  {
+   "id": "l07",
+   "text": "Six people, fifty dollars each. That's three hundred dollars."
+  },
+  {
+   "id": "l08",
+   "text": "When a category is empty, she stops spending."
+  },
+  {
+   "id": "l09",
+   "text": "Pro tip: save a little every month. Six hundred dollars is just fifty a month."
+  },
+  {
+   "id": "l10",
+   "text": "Same Christmas. No January debt."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: holiday budget\n- All amounts are examples: gifts $500, food $250, decorations $100, travel $300 = $1,150.\n- 6 people × $50 = $300. 12 months × $50 = $600.\n- Credit card balances not paid in full by the due date usually accrue interest (Federal Reserve G.19 has shown average card rates of about 20% or more in recent years).\n- Method: set a total budget first, then a limit per category/person, stop when it's used (common budgeting advice, e.g. CFPB \"Plan for holiday spending\").\n",
+ "titelbild": {
+  "zeile1": "CHRISTMAS COSTS",
+  "zeile2": "more than you think",
+  "farbe": "#2e9e44",
+  "szene_sekunde": 3.2
+ },
+ "beschreibung": "Christmas is coming. Do you know what it will really cost you? 🎄\n\nGifts, food, decorations, travel: it adds up fast, and if it all goes on a card, the bill arrives in January with interest. Penny picks one number first (her holiday budget), gives every name on her list a gift limit, and stops when a category is empty. Pro tip: $600 for next Christmas is just $50 a month.\n\n📊 All amounts are examples. Not financial advice.\n\n👇 Do you set a Christmas budget? Yes / no?\n💬 What's your gift limit per person?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #christmas #holidaybudget #budgeting #savingmoney #personalfinance #moneytips"
+}

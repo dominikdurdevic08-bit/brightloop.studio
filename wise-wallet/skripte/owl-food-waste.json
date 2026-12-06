@@ -1,0 +1,61 @@
+{
+ "projekt": "owl-food-waste",
+ "thema": "Lebensmittelverschwendung",
+ "youtube_titel": "You Throw Away $1,500 a Year (Without Noticing) 🗑️ #shorts",
+ "geplant": "2026-12-09T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "This family throws fifteen hundred dollars in the trash. Every single year."
+  },
+  {
+   "id": "l02",
+   "text": "Not cash. Food. In America, thirty to forty percent of the food supply is wasted."
+  },
+  {
+   "id": "l03",
+   "text": "For an average family of four, that's about fifteen hundred dollars a year."
+  },
+  {
+   "id": "l04",
+   "text": "Three easy fixes."
+  },
+  {
+   "id": "l05",
+   "text": "One: check your fridge, then shop with a list."
+  },
+  {
+   "id": "l06",
+   "text": "Two: first in, first out. Older food to the front."
+  },
+  {
+   "id": "l07",
+   "text": "Three: freeze it before it goes bad. Bread, bananas, leftovers."
+  },
+  {
+   "id": "l08",
+   "text": "And best if used by is about quality, not safety."
+  },
+  {
+   "id": "l09",
+   "text": "Cut your waste in half, and that's seven hundred fifty dollars a year."
+  },
+  {
+   "id": "l10",
+   "text": "Same food. Less trash. More money."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: food waste\n- USDA: in the United States, food waste is estimated at 30-40% of the food supply.\n- USDA \"Let's Talk Trash\": an average family of four leaves food worth nearly $1,500 uneaten each year.\n- USDA/FSIS: \"Best if used by\" dates describe quality, not safety (except infant formula). Use-by dates should be followed.\n- Half of $1,500 = $750.\n- Tips (USDA/FDA consumer advice): plan meals and shop with a list, first in first out, freeze food before it spoils.\n",
+ "titelbild": {
+  "zeile1": "$1,500",
+  "zeile2": "in the trash every year",
+  "farbe": "#d8263a",
+  "szene_sekunde": 2.0
+ },
+ "beschreibung": "This family throws $1,500 in the trash every year. Not cash: food. 🗑️\n\nIn the US, 30 to 40% of the food supply is wasted, about $1,500 a year for an average family of four. 3 easy fixes: check your fridge and shop with a list, first in first out, and freeze food before it goes bad. And \"best if used by\" is about quality, not safety. Cut your waste in half and that's $750 a year.\n\n📊 Source: USDA (food waste FAQ, \"Let's Talk Trash\", FSIS food product dating). Not financial advice.\n\n👇 Which tip will you try first: 1, 2 or 3?\n💬 What food do you throw away most often?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #foodwaste #savingmoney #frugalliving #moneytips #personalfinance #budgeting"
+}

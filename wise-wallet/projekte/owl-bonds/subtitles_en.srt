@@ -1,0 +1,39 @@
+1
+00:00:00,250 --> 00:00:04,898
+Everyone talks about stocks. But the global bond market is even bigger.
+
+2
+00:00:05,348 --> 00:00:09,800
+A bond is simply a loan. You lend money to a government or a company.
+
+3
+00:00:10,150 --> 00:00:13,040
+Penny lends one thousand dollars for ten years.
+
+4
+00:00:13,320 --> 00:00:17,403
+Every year she gets interest. Say four percent, that's forty dollars.
+
+5
+00:00:17,683 --> 00:00:21,067
+After ten years, she gets her thousand dollars back.
+
+6
+00:00:21,467 --> 00:00:25,501
+Usually less risky than stocks, but usually lower returns too.
+
+7
+00:00:25,901 --> 00:00:30,754
+Here's the twist. When interest rates go up, old bond prices go down.
+
+8
+00:00:31,034 --> 00:00:36,013
+New bonds pay more, so nobody pays full price for Penny's four percent bond.
+
+9
+00:00:36,413 --> 00:00:41,892
+But if she holds it to the end, she still gets her money back, unless the borrower can't pay.
+
+10
+00:00:42,242 --> 00:00:45,074
+That's why many investors mix stocks and bonds.

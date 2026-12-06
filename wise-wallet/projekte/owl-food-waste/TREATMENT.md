@@ -1,0 +1,3 @@
+# owl-food-waste: treatment
+Same drawn owl style as the other Wise Wallet shorts (Penny with glasses and bow, Max with blue cap), no channel name in the picture. Money flies into a trash can, counter to $1,500 a year. Not cash, food: bar 30-40% of the US food supply (USDA, minor). Owl family of four with $1,500 tag. 3 easy fixes: 1 check the fridge and shop with a list, 2 first in first out (OLD/NEW boxes swap), 3 freeze it (bread, bananas, leftovers). "Best if used by" = quality, not safety. Cut waste in half = $750 jar. Ending: same food, less trash, more money.
+Voice: Kokoro am_michael. Scenes in szenen.js from the shared owl helpers.

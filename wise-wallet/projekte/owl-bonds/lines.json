@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Everyone talks about stocks. But the global bond market is even bigger.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l02",
+  "text": "A bond is simply a loan. You lend money to a government or a company.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "Penny lends one thousand dollars for ten years.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Penny lends $1,000 for 10 years."
+ },
+ {
+  "id": "l04",
+  "text": "Every year she gets interest. Say four percent, that's forty dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Every year she gets interest. Say 4%, that's $40."
+ },
+ {
+  "id": "l05",
+  "text": "After ten years, she gets her thousand dollars back.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After 10 years, she gets her $1,000 back."
+ },
+ {
+  "id": "l06",
+  "text": "Usually less risky than stocks, but usually lower returns too.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Here's the twist. When interest rates go up, old bond prices go down.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "New bonds pay more, so nobody pays full price for Penny's four percent bond.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "New bonds pay more, so nobody pays full price for Penny's 4% bond."
+ },
+ {
+  "id": "l09",
+  "text": "But if she holds it to the end, she still gets her money back, unless the borrower can't pay.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l10",
+  "text": "That's why many investors mix stocks and bonds.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
