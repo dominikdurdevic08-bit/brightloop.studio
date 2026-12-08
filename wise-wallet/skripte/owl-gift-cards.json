@@ -1,0 +1,53 @@
+{
+ "projekt": "owl-gift-cards",
+ "thema": "Vergessene Geschenkkarten",
+ "youtube_titel": "There's $187 Hiding in Your Drawer 🎁 #shorts",
+ "geplant": "2026-12-10T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "There's probably a hundred eighty seven dollars hiding in your drawer right now."
+  },
+  {
+   "id": "l02",
+   "text": "Not cash. Gift cards you forgot about."
+  },
+  {
+   "id": "l03",
+   "text": "Almost half of American adults have at least one unused gift card."
+  },
+  {
+   "id": "l04",
+   "text": "Together, that's about twenty three billion dollars. Just sitting there."
+  },
+  {
+   "id": "l05",
+   "text": "And cards get lost, stores close, and some cards can charge fees after a year of no use."
+  },
+  {
+   "id": "l06",
+   "text": "Penny's fix: put every card in one place and check the balance."
+  },
+  {
+   "id": "l07",
+   "text": "Then use them first, like on the gifts you're buying anyway."
+  },
+  {
+   "id": "l08",
+   "text": "Same money. Finally spent."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: unused gift cards\n- Bankrate survey (January 2024): 47% of US adults have at least one unused gift card, voucher or store credit; average unused value about $187 per person; about $23 billion in total.\n- US CARD Act (2009) / CFPB: gift cards cannot expire within 5 years of purchase or last load; inactivity (dormancy) fees are only allowed after 12 months of no use, max. one per month, and must be disclosed.\n- Cards can be lost, and stores can close or go bankrupt (cards may become worthless).\n",
+ "titelbild": {
+  "zeile1": "$187",
+  "zeile2": "hiding in your drawer",
+  "farbe": "#2e9e44",
+  "szene_sekunde": 2.0
+ },
+ "beschreibung": "There's probably $187 hiding in your drawer right now. Not cash: gift cards you forgot about. 🎁\n\nAlmost half of US adults have at least one unused gift card, about $23 billion in total. Cards get lost, stores close, and some cards can charge inactivity fees after a year of no use. Penny's fix: put every card in one place, check the balance, and use them first, like on the gifts you're buying anyway.\n\n📊 Source: Bankrate survey (Jan 2024); CFPB on gift card rules (CARD Act). Not financial advice.\n\n👇 How many gift cards are in your drawer right now?\n💬 What's the oldest gift card you still have?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #giftcards #savingmoney #christmas #moneytips #personalfinance #frugalliving"
+}

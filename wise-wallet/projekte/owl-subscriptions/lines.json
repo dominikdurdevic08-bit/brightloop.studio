@@ -1,0 +1,53 @@
+[
+ {
+  "id": "l01",
+  "text": "Max thinks he spends eighty six dollars a month on subscriptions.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Max thinks he spends $86 a month on subscriptions."
+ },
+ {
+  "id": "l02",
+  "text": "The real number? Two hundred nineteen dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The real number? $219."
+ },
+ {
+  "id": "l03",
+  "text": "In one survey, that's what people really paid, on average. Way more than they guessed.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "The gap: a hundred thirty three dollars a month. Almost sixteen hundred dollars a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The gap: $133 a month. Almost $1,600 a year."
+ },
+ {
+  "id": "l05",
+  "text": "Free trials that turned into payments. Apps you opened once.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Penny's fix: open your bank statement and list every subscription.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Cancel anything you didn't use last month.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Miss it? You can always sign back up.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

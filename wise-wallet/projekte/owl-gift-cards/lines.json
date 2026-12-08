@@ -1,0 +1,52 @@
+[
+ {
+  "id": "l01",
+  "text": "There's probably a hundred eighty seven dollars hiding in your drawer right now.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "There's probably $187 hiding in your drawer right now."
+ },
+ {
+  "id": "l02",
+  "text": "Not cash. Gift cards you forgot about.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "Almost half of American adults have at least one unused gift card.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Together, that's about twenty three billion dollars. Just sitting there.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Together, that's about $23 billion. Just sitting there."
+ },
+ {
+  "id": "l05",
+  "text": "And cards get lost, stores close, and some cards can charge fees after a year of no use.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Penny's fix: put every card in one place and check the balance.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Then use them first, like on the gifts you're buying anyway.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Same money. Finally spent.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

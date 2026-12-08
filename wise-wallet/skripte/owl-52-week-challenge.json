@@ -1,0 +1,53 @@
+{
+ "projekt": "owl-52-week-challenge",
+ "thema": "52-Wochen-Sparchallenge",
+ "youtube_titel": "Save $1,378 by Next Christmas Starting With $1 💰 #shorts",
+ "geplant": "2026-12-11T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Want thirteen hundred seventy eight dollars by next Christmas? Start with one dollar."
+  },
+  {
+   "id": "l02",
+   "text": "It's called the fifty two week challenge."
+  },
+  {
+   "id": "l03",
+   "text": "Week one, save one dollar. Week two, two dollars. Week three, three."
+  },
+  {
+   "id": "l04",
+   "text": "Every week, just one dollar more."
+  },
+  {
+   "id": "l05",
+   "text": "In week fifty two, you save fifty two dollars."
+  },
+  {
+   "id": "l06",
+   "text": "Add it all up: thirteen hundred seventy eight dollars."
+  },
+  {
+   "id": "l07",
+   "text": "Too hard in December? Flip it. Start with fifty two dollars while motivation is high."
+  },
+  {
+   "id": "l08",
+   "text": "Start in January. Thank yourself in December."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: 52 week challenge\n- Week n: save $n. Total = 1 + 2 + ... + 52 = 52 x 53 / 2 = $1,378.\n- Reverse version: start with $52 in week 1 and go down to $1; same total.\n",
+ "titelbild": {
+  "zeile1": "$1,378",
+  "zeile2": "starting with $1",
+  "farbe": "#2e9e44",
+  "szene_sekunde": 2.0
+ },
+ "beschreibung": "Want $1,378 by next Christmas? Start with $1. 💰\n\nIt's called the 52 week challenge: week 1 you save $1, week 2 $2, week 3 $3, every week just $1 more. In week 52 you save $52. Add it all up: $1,378. Too hard in December? Flip it and start with $52 while motivation is high. Start in January, thank yourself in December.\n\n📊 Math: 1 + 2 + ... + 52 = $1,378. Not financial advice.\n\n👇 Are you in for 2027? Yes / no?\n💬 Normal or reversed: which version would you pick?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #savingmoney #52weekchallenge #moneychallenge #newyear #personalfinance #budgeting"
+}

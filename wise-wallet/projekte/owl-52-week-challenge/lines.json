@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l01",
+  "text": "Want thirteen hundred seventy eight dollars by next Christmas? Start with one dollar.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Want $1,378 by next Christmas? Start with $1."
+ },
+ {
+  "id": "l02",
+  "text": "It's called the fifty two week challenge.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "It's called the 52 week challenge."
+ },
+ {
+  "id": "l03",
+  "text": "Week one, save one dollar. Week two, two dollars. Week three, three.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Week 1, save $1. Week 2, $2. Week 3, 3."
+ },
+ {
+  "id": "l04",
+  "text": "Every week, just one dollar more.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Every week, just $1 more."
+ },
+ {
+  "id": "l05",
+  "text": "In week fifty two, you save fifty two dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "In week 52, you save $52."
+ },
+ {
+  "id": "l06",
+  "text": "Add it all up: thirteen hundred seventy eight dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Add it all up: $1,378."
+ },
+ {
+  "id": "l07",
+  "text": "Too hard in December? Flip it. Start with fifty two dollars while motivation is high.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Too hard in December? Flip it. Start with $52 while motivation is high."
+ },
+ {
+  "id": "l08",
+  "text": "Start in January. Thank yourself in December.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

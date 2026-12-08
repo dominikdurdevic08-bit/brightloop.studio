@@ -1,0 +1,53 @@
+{
+ "projekt": "owl-subscriptions",
+ "thema": "Vergessene Abos",
+ "youtube_titel": "You Pay $133 a Month More Than You Think 📱 #shorts",
+ "geplant": "2026-12-10T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Max thinks he spends eighty six dollars a month on subscriptions."
+  },
+  {
+   "id": "l02",
+   "text": "The real number? Two hundred nineteen dollars."
+  },
+  {
+   "id": "l03",
+   "text": "In one survey, that's what people really paid, on average. Way more than they guessed."
+  },
+  {
+   "id": "l04",
+   "text": "The gap: a hundred thirty three dollars a month. Almost sixteen hundred dollars a year."
+  },
+  {
+   "id": "l05",
+   "text": "Free trials that turned into payments. Apps you opened once."
+  },
+  {
+   "id": "l06",
+   "text": "Penny's fix: open your bank statement and list every subscription."
+  },
+  {
+   "id": "l07",
+   "text": "Cancel anything you didn't use last month."
+  },
+  {
+   "id": "l08",
+   "text": "Miss it? You can always sign back up."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: subscriptions\n- C+R Research subscription survey (2022, US adults): respondents estimated their monthly subscription spending at about $86 on average; actual spending was about $219 per month.\n- Gap: $219 - $86 = $133 per month; x 12 = $1,596 per year (almost $1,600).\n- App prices in the video are examples.\n",
+ "titelbild": {
+  "zeile1": "$133",
+  "zeile2": "a month you forgot",
+  "farbe": "#d8263a",
+  "szene_sekunde": 2.0
+ },
+ "beschreibung": "Max thinks he spends $86 a month on subscriptions. The real number? $219. 📱\n\nIn one survey, people guessed $86 a month, but really paid $219 on average. That's a gap of $133 a month, almost $1,600 a year. Free trials that turned into payments, apps you opened once. Penny's fix: open your bank statement, list every subscription, and cancel anything you didn't use last month. Miss it? You can always sign back up.\n\n📊 Source: C+R Research subscription survey (2022). App prices in the video are examples. Not financial advice.\n\n👇 How many subscriptions do you pay for? Guess first, then check!\n💬 Which one would you cancel today?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #subscriptions #savingmoney #budgeting #moneytips #personalfinance #frugalliving"
+}

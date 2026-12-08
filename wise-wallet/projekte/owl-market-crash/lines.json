@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "Max had ten thousand dollars in stocks. One month later, it was sixty six hundred.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Max had $10,000 in stocks. One month later, it was $6,600."
+ },
+ {
+  "id": "l02",
+  "text": "That really happened. In early twenty twenty, the S and P five hundred fell about thirty four percent in five weeks.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That really happened. In early 2020, the S&P 500 fell about 34% in 5 weeks."
+ },
+ {
+  "id": "l03",
+  "text": "Max panicked and sold. He locked in a thirty four hundred dollar loss.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Max panicked and sold. He locked in a $3,400 loss."
+ },
+ {
+  "id": "l04",
+  "text": "Penny did nothing. She just held.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "By August twenty twenty, the index hit a new record high.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "By August 2020, the index hit a new record high."
+ },
+ {
+  "id": "l06",
+  "text": "Penny's money was back. Max's loss was permanent.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Crashes are scary. Selling at the bottom makes the loss real.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Past results don't guarantee the future. But panic is expensive.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
