@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l01",
+  "text": "You spent eighteen hundred twenty five dollars on coffee this year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You spent $1,825 on coffee this year."
+ },
+ {
+  "id": "l02",
+  "text": "That's five dollars a day, every single day.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's $5 a day, every single day."
+ },
+ {
+  "id": "l03",
+  "text": "Now imagine investing that five dollars instead of spending it.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Now imagine investing that $5 instead of spending it."
+ },
+ {
+  "id": "l04",
+  "text": "At seven percent a year, it starts small.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "At 7% a year, it starts small."
+ },
+ {
+  "id": "l05",
+  "text": "After ten years: about twenty six thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After 10 years: about $26,000."
+ },
+ {
+  "id": "l06",
+  "text": "After thirty years: about one hundred eighty five thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After 30 years: about $185,000."
+ },
+ {
+  "id": "l07",
+  "text": "Same five dollars. Completely different ending.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Same $5. Completely different ending."
+ },
+ {
+  "id": "l08",
+  "text": "You don't need more income. You need a different habit.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

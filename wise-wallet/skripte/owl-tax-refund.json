@@ -1,0 +1,29 @@
+{
+ "projekt": "owl-tax-refund",
+ "thema": "Steuererstattung als zinsloser Kredit an den Staat",
+ "youtube_titel": "Your Tax Refund Is NOT a Gift 🧾 #shorts",
+ "geplant": "2026-12-13T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {"id": "l01", "text": "You got a three thousand dollar tax refund. Nice, right?"},
+  {"id": "l02", "text": "That's not a gift. It's your own money."},
+  {"id": "l03", "text": "You overpaid the government all year, two hundred fifty dollars a month."},
+  {"id": "l04", "text": "They just gave it back. With zero interest."},
+  {"id": "l05", "text": "You basically gave the government an interest free loan."},
+  {"id": "l06", "text": "That same two hundred fifty dollars a month, in a savings account, could have earned you real interest."},
+  {"id": "l07", "text": "Fix it by adjusting your tax withholding, not by waiting for April."},
+  {"id": "l08", "text": "Let the government owe you nothing, and let your money work all year."}
+ ],
+ "quellen_und_fakten": "# Facts: tax refund\n- A tax refund is an overpayment the government returns; it was already your money, held interest-free during the year.\n- $250/month overpaid x 12 = $3,000/year refund (exact math).\n- Fix: adjust tax withholding (e.g. US Form W-4) so less is withheld during the year instead of refunded in a lump sum.\n- Example amounts; withholding rules differ by country/state. Not tax advice.\n",
+ "titelbild": {
+  "zeile1": "$3,000 refund?",
+  "zeile2": "that's a 0% loan you gave them",
+  "farbe": "#d8263a",
+  "szene_sekunde": 1.2
+ },
+ "beschreibung": "Your tax refund is NOT a gift. 🧾\n\nA $3,000 refund means you overpaid the government about $250 a month, all year, and they gave it back with 0% interest. That's basically an interest-free loan you gave away. That same $250/month in a savings account could have earned you real interest instead. Fix it by adjusting your tax withholding, not by waiting for a refund in April.\n\n📊 Example amounts. Withholding rules vary by country/state. Not tax or financial advice.\n\n👇 Do you usually get a refund, or owe money?\n💬 Have you ever adjusted your withholding?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #taxrefund #personalfinance #moneytips #taxes #budgeting #savingmoney"
+}

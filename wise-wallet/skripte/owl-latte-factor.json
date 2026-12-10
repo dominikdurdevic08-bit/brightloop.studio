@@ -1,0 +1,29 @@
+{
+ "projekt": "owl-latte-factor",
+ "thema": "Latte Factor (Kaffeegewohnheit)",
+ "youtube_titel": "You Spent $1,825 on Coffee This Year ☕ #shorts",
+ "geplant": "2026-12-12T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {"id": "l01", "text": "You spent eighteen hundred twenty five dollars on coffee this year."},
+  {"id": "l02", "text": "That's five dollars a day, every single day."},
+  {"id": "l03", "text": "Now imagine investing that five dollars instead of spending it."},
+  {"id": "l04", "text": "At seven percent a year, it starts small."},
+  {"id": "l05", "text": "After ten years: about twenty six thousand dollars."},
+  {"id": "l06", "text": "After thirty years: about one hundred eighty five thousand dollars."},
+  {"id": "l07", "text": "Same five dollars. Completely different ending."},
+  {"id": "l08", "text": "You don't need more income. You need a different habit."}
+ ],
+ "quellen_und_fakten": "# Facts: latte factor\n- $5/day x 365 days = $1,825/year (exact).\n- Invested at $5/day = $152.08/month, 7%/yr avg return (compounded monthly, long-run approx. US stock market average after inflation):\n  - After 10 years: ~$26,300\n  - After 30 years: ~$185,600\n- 7% is a commonly cited long-term average stock market return assumption (approximate, not guaranteed; actual returns vary and can be negative in any given year).\n",
+ "titelbild": {
+  "zeile1": "$1,825",
+  "zeile2": "spent on coffee a year",
+  "farbe": "#d8263a",
+  "szene_sekunde": 1.5
+ },
+ "beschreibung": "You spent $1,825 on coffee this year. ☕\n\nThat's $5 a day, every single day. Now imagine investing that $5 instead: at a 7%/yr average return, it's about $26,000 after 10 years, and about $185,000 after 30 years. Same $5, completely different ending. You don't need more income, you need a different habit.\n\n📊 Math: $5 x 365 = $1,825/yr. Growth assumes 7%/yr average return, compounded monthly. Not financial advice.\n\n👇 Could you cut your coffee budget in half?\n💬 What's your biggest daily 'small' expense?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #savingmoney #lattefactor #investing #personalfinance #moneytips #compoundinterest"
+}

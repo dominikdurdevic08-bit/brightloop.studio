@@ -1,0 +1,53 @@
+[
+ {
+  "id": "l01",
+  "text": "You got a three thousand dollar tax refund. Nice, right?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You got a $3,000 tax refund. Nice, right?"
+ },
+ {
+  "id": "l02",
+  "text": "That's not a gift. It's your own money.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "You overpaid the government all year, two hundred fifty dollars a month.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You overpaid the government all year, $250 a month."
+ },
+ {
+  "id": "l04",
+  "text": "They just gave it back. With zero interest.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "You basically gave the government an interest free loan.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "That same two hundred fifty dollars a month, in a savings account, could have earned you real interest.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That same $250 a month, in a savings account, could have earned you real interest."
+ },
+ {
+  "id": "l07",
+  "text": "Fix it by adjusting your tax withholding, not by waiting for April.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Let the government owe you nothing, and let your money work all year.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

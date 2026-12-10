@@ -1,0 +1,55 @@
+[
+ {
+  "id": "l01",
+  "text": "You just bought a thirty thousand dollar car.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You just bought a $30,000 car."
+ },
+ {
+  "id": "l02",
+  "text": "The moment you drive it off the lot, it's worth about twenty seven thousand.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The moment you drive it off the lot, it's worth about $27,000."
+ },
+ {
+  "id": "l03",
+  "text": "Three thousand dollars gone. Just like that.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$3,000 gone. Just like that."
+ },
+ {
+  "id": "l04",
+  "text": "After one full year, it's often worth closer to twenty four thousand.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "After one full year, it's often worth closer to $24,000."
+ },
+ {
+  "id": "l05",
+  "text": "That's about twenty percent, gone in twelve months.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's about 20%, gone in 12 months."
+ },
+ {
+  "id": "l06",
+  "text": "A car bought two or three years old skips most of that drop.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Same car, same miles left, thousands cheaper.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Let someone else pay for new car smell.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

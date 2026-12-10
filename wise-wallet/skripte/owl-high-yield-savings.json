@@ -1,0 +1,29 @@
+{
+ "projekt": "owl-high-yield-savings",
+ "thema": "Hochzins-Sparkonto vs. normales Sparkonto",
+ "youtube_titel": "Your Bank Pays You $1 a Year. This One Pays $450 💰 #shorts",
+ "geplant": "2026-12-12T17:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {"id": "l01", "text": "Your savings account pays you one dollar a year."},
+  {"id": "l02", "text": "On ten thousand dollars. That's it. Literally one dollar."},
+  {"id": "l03", "text": "That's a point zero one percent interest rate."},
+  {"id": "l04", "text": "A high yield savings account can pay four and a half percent."},
+  {"id": "l05", "text": "Same ten thousand dollars. Four hundred fifty dollars a year."},
+  {"id": "l06", "text": "Same safety. Same bank insurance. Way more interest."},
+  {"id": "l07", "text": "Switching takes about ten minutes online."},
+  {"id": "l08", "text": "Your money shouldn't sleep for free."}
+ ],
+ "quellen_und_fakten": "# Facts: high-yield savings\n- Traditional/brick-and-mortar savings accounts commonly pay very low APY, often around 0.01%-0.05% (widely cited national average range, e.g. FDIC national rate data).\n- Online high-yield savings accounts have commonly offered APYs around 4-5% in recent years; rates change with central bank rates and vary by bank.\n- $10,000 at 0.01% APY = $1/year. $10,000 at 4.5% APY = $450/year (simple interest approximation).\n- FDIC/NCUA-style deposit insurance limits apply to both account types up to the legal limit; insurance program specifics vary by country.\n- Rates fluctuate; figures here are illustrative, not a specific offer. Not financial advice.\n",
+ "titelbild": {
+  "zeile1": "$1 vs $450",
+  "zeile2": "same $10,000, a year",
+  "farbe": "#2e9e44",
+  "szene_sekunde": 2.0
+ },
+ "beschreibung": "Your bank pays you $1 a year. This one pays $450. 💰\n\nA normal savings account can pay as little as 0.01% interest: on $10,000, that's $1 a year. A high-yield savings account can pay around 4.5%: same $10,000, $450 a year. Same safety, same deposit insurance, way more interest. Switching usually takes about 10 minutes online. Your money shouldn't sleep for free.\n\n📊 Rates vary by bank and change over time; figures are illustrative. Deposit insurance limits apply. Not financial advice.\n\n👇 Do you know your savings account's interest rate right now?\n💬 Have you ever switched banks for a better rate?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #savingsaccount #highyieldsavings #personalfinance #moneytips #interestrate #savingmoney"
+}
