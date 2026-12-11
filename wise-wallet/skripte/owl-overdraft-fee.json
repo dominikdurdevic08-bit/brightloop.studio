@@ -1,0 +1,19 @@
+{
+ "projekt": "owl-overdraft-fee",
+ "thema": "Overdraft-Gebühren",
+ "youtube_titel": "Everyone knows these 4 notes. Do you? 😳",
+ "geplant": "2026-12-12T20:00:00+01:00",
+ "stimme": {"modell": "Kokoro-82M v1.0 (ONNX)", "stimme": "am_michael", "tempo": 1.0},
+ "sprechtext": [
+  {"id": "l01", "text": "You got charged thirty five dollars for being five dollars short."},
+  {"id": "l02", "text": "That's a normal overdraft fee. The average one is about thirty five dollars."},
+  {"id": "l03", "text": "Banks collect billions of dollars a year from fees just like that one."},
+  {"id": "l04", "text": "Most of it comes from a small group of customers who overdraft again and again."},
+  {"id": "l05", "text": "A low balance alert takes two minutes to turn on."},
+  {"id": "l06", "text": "Linking a backup savings account is usually free too."},
+  {"id": "l07", "text": "Either one can turn a thirty five dollar fee into zero."},
+  {"id": "l08", "text": "Check your settings before you need them."}
+ ],
+ "quellen_und_fakten": "siehe FACTS.md",
+ "beschreibung": "Your bank can charge you $35 for being $5 short. 🏦\n\nThat's a normal overdraft fee, and US banks collect billions of dollars a year from fees just like it, concentrated among a small group of repeat overdrafters. A low-balance alert or a free linked backup savings account can turn that $35 fee into $0.\n\n📊 Average fee and totals are illustrative estimates; figures vary by bank and year. Not financial advice.\n\n👇 Has this happened to you?\n💬 Have you turned on low-balance alerts?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #overdraft #personalfinance #moneytips #banking #budgeting #savingmoney"
+}

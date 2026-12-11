@@ -1,0 +1,19 @@
+{
+ "projekt": "owl-401k-match",
+ "thema": "Verpasster 401(k) Arbeitgeber-Match",
+ "youtube_titel": "You're Leaving $1,336 a Year on the Table 💸 #shorts",
+ "geplant": "2026-12-14T11:00:00+01:00",
+ "stimme": {"modell": "Kokoro-82M v1.0 (ONNX)", "stimme": "am_michael", "tempo": 1.0},
+ "sprechtext": [
+  {"id": "l01", "text": "If your job offers a four oh one k match, you might be leaving money on the table."},
+  {"id": "l02", "text": "One widely cited study found about one in four workers miss their full employer match."},
+  {"id": "l03", "text": "On average, that was about thirteen hundred thirty six dollars a year, left unclaimed."},
+  {"id": "l04", "text": "That's not your money growing slower. That's free money never showing up at all."},
+  {"id": "l05", "text": "The fix is usually one setting: contribute enough to get the full match."},
+  {"id": "l06", "text": "Many plans match fifty cents or a dollar for every dollar you put in, up to a limit."},
+  {"id": "l07", "text": "Below that limit, it's the closest thing to a guaranteed return you'll ever get."},
+  {"id": "l08", "text": "Check your paycheck. Don't leave the match on the table."}
+ ],
+ "quellen_und_fakten": "siehe FACTS.md",
+ "beschreibung": "You might be leaving $1,336 a year on the table. 💸\n\nA widely cited study found about 1 in 4 workers don't contribute enough to get their full 401(k) employer match, missing an average of about $1,336 a year. That's not slower growth, that's free money that never shows up. Most plans just need one setting fixed: contribute enough to get the full match.\n\n📊 Based on a 2015 Financial Engines study (~4.4M plan participants); exact figures vary by employer today. Not financial advice.\n\n👇 Are you getting your full match?\n💬 Did you know your plan's match formula?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #401k #personalfinance #moneytips #retirement #investing #budgeting"
+}

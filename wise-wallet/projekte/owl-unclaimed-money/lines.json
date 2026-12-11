@@ -1,0 +1,52 @@
+[
+ {
+  "id": "l01",
+  "text": "Somewhere out there, about seventy billion dollars is just sitting unclaimed.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Somewhere out there, about $70 billion is just sitting unclaimed."
+ },
+ {
+  "id": "l02",
+  "text": "It's called unclaimed property: old bank accounts, forgotten deposits, uncashed checks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "State treasurers are required to hold it until someone claims it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Roughly one in seven people in the US has unclaimed money waiting somewhere.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "There's one official, free search covering every state: missing money dot com.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "There's one official, free search covering every state: missingmoney.com."
+ },
+ {
+  "id": "l06",
+  "text": "It's run by the state treasurers themselves. No fee to search, no fee to claim.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Search your name, your old addresses, and family members too.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Takes two minutes. Might be worth a lot more than that.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

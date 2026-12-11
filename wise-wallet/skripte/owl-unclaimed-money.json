@@ -1,0 +1,19 @@
+{
+ "projekt": "owl-unclaimed-money",
+ "thema": "Unclaimed Money / Unclaimed Property",
+ "youtube_titel": "Someone Is Holding $70 Billion That's Yours 💰 #shorts",
+ "geplant": "2026-12-14T16:00:00+01:00",
+ "stimme": {"modell": "Kokoro-82M v1.0 (ONNX)", "stimme": "am_michael", "tempo": 1.0},
+ "sprechtext": [
+  {"id": "l01", "text": "Somewhere out there, about seventy billion dollars is just sitting unclaimed."},
+  {"id": "l02", "text": "It's called unclaimed property: old bank accounts, forgotten deposits, uncashed checks."},
+  {"id": "l03", "text": "State treasurers are required to hold it until someone claims it."},
+  {"id": "l04", "text": "Roughly one in seven people in the US has unclaimed money waiting somewhere."},
+  {"id": "l05", "text": "There's one official, free search covering every state: missing money dot com."},
+  {"id": "l06", "text": "It's run by the state treasurers themselves. No fee to search, no fee to claim."},
+  {"id": "l07", "text": "Search your name, your old addresses, and family members too."},
+  {"id": "l08", "text": "Takes two minutes. Might be worth a lot more than that."}
+ ],
+ "quellen_und_fakten": "siehe FACTS.md",
+ "beschreibung": "There's about $70 billion in unclaimed money sitting with US state treasurers. 💰\n\nOld bank accounts, forgotten deposits, uncashed checks: states are required to hold it until someone claims it. Roughly 1 in 7 people has unclaimed property waiting somewhere. missingmoney.com is the official, free, multi-state search, no fee to search or claim.\n\n📊 National total and 1-in-7 figure are commonly cited NAUPA estimates and vary by year/source. Not financial advice.\n\n👇 Have you ever checked?\n💬 Tag someone who should search their name.\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #unclaimedmoney #personalfinance #moneytips #freemoney #budgeting #savingmoney"
+}

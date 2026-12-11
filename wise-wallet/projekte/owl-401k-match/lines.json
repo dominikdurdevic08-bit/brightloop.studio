@@ -1,0 +1,52 @@
+[
+ {
+  "id": "l01",
+  "text": "If your job offers a four oh one k match, you might be leaving money on the table.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "If your job offers a 401(k) match, you might be leaving money on the table."
+ },
+ {
+  "id": "l02",
+  "text": "One widely cited study found about one in four workers miss their full employer match.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "On average, that was about thirteen hundred thirty six dollars a year, left unclaimed.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "On average, that was about $1,336 a year, left unclaimed."
+ },
+ {
+  "id": "l04",
+  "text": "That's not your money growing slower. That's free money never showing up at all.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "The fix is usually one setting: contribute enough to get the full match.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Many plans match fifty cents or a dollar for every dollar you put in, up to a limit.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Below that limit, it's the closest thing to a guaranteed return you'll ever get.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Check your paycheck. Don't leave the match on the table.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

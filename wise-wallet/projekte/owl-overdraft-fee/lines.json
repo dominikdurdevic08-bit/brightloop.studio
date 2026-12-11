@@ -1,0 +1,53 @@
+[
+ {
+  "id": "l01",
+  "text": "You got charged thirty five dollars for being five dollars short.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You got charged $35 for being $5 short."
+ },
+ {
+  "id": "l02",
+  "text": "That's a normal overdraft fee. The average one is about thirty five dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's a normal overdraft fee. The average one is about $35."
+ },
+ {
+  "id": "l03",
+  "text": "Banks collect billions of dollars a year from fees just like that one.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Most of it comes from a small group of customers who overdraft again and again.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "A low balance alert takes two minutes to turn on.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Linking a backup savings account is usually free too.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Either one can turn a thirty five dollar fee into zero.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Either one can turn a $35 fee into $0."
+ },
+ {
+  "id": "l08",
+  "text": "Check your settings before you need them.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
