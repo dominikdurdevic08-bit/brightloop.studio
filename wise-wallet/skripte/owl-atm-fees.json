@@ -1,0 +1,47 @@
+{
+ "projekt": "owl-atm-fees",
+ "thema": "ATM-Gebühren",
+ "youtube_titel": "Your ATM Charges You Twice: $4.77 For Your Own Cash 🏧 #shorts",
+ "geplant": "2026-12-16T12:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "That ATM just charged you almost five dollars to take out your own money."
+  },
+  {
+   "id": "l02",
+   "text": "Here's how. The average out of network ATM costs about four seventy seven."
+  },
+  {
+   "id": "l03",
+   "text": "Because you pay twice. The ATM owner charges one fee, and your own bank adds another."
+  },
+  {
+   "id": "l04",
+   "text": "Do that twice a week, and it's almost five hundred dollars a year."
+  },
+  {
+   "id": "l05",
+   "text": "Five hundred dollars, just for cash you already had. So how do you stop it?"
+  },
+  {
+   "id": "l06",
+   "text": "Use your own bank's ATMs, or get cash back at the grocery store, usually for free."
+  },
+  {
+   "id": "l07",
+   "text": "And some online banks even refund your ATM fees every month."
+  },
+  {
+   "id": "l08",
+   "text": "Stop paying rent on your own money."
+  }
+ ],
+ "quellen_und_fakten": "siehe projekte/owl-atm-fees/FACTS.md",
+ "beschreibung": "That ATM just charged you almost $5 to take out your own money. 🏧\n\nThe average out-of-network ATM withdrawal costs about $4.77, because you pay twice: the ATM owner's surcharge (~$3.19) plus your own bank's fee (~$1.58). Twice a week, that's almost $500 a year, just for cash you already had. Use your bank's own ATMs, get free cash back at the grocery store, or pick a bank that refunds ATM fees.\n\n📊 Averages from Bankrate's 2024 ATM fee study; fees vary by bank. Not financial advice.\n\n👇 When did you last pay an ATM fee?\n💬 Do you still use cash every week?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #atmfees #personalfinance #moneytips #banking #budgeting #savingmoney"
+}

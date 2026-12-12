@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "That ATM just charged you almost five dollars to take out your own money.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That ATM just charged you almost $5 to take out your own money."
+ },
+ {
+  "id": "l02",
+  "text": "Here's how. The average out of network ATM costs about four seventy seven.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Here's how. The average out-of-network ATM costs about $4.77."
+ },
+ {
+  "id": "l03",
+  "text": "Because you pay twice. The ATM owner charges one fee, and your own bank adds another.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Do that twice a week, and it's almost five hundred dollars a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Do that twice a week, and it's almost $500 a year."
+ },
+ {
+  "id": "l05",
+  "text": "Five hundred dollars, just for cash you already had. So how do you stop it?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$500, just for cash you already had. So how do you stop it?"
+ },
+ {
+  "id": "l06",
+  "text": "Use your own bank's ATMs, or get cash back at the grocery store, usually for free.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "And some online banks even refund your ATM fees every month.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Stop paying rent on your own money.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
