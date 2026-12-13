@@ -271,9 +271,10 @@ const SC = [
   ['l03', t => {
     const k = seg(t, T('l03'), E('l03'));
     P(t, T('l03'), p => at(540 * U, Y - 860 * U, p, () => txt('BALANCE', 0, 0, 72 * U, INK), -.02));
-    bar(140 * U, Y - 760 * U, 800 * U, 80 * U, 1 - .06 * k, RED);
-    at(540 * U, Y - 600 * U, 1, () => txt('$' + Math.round(3000 - 120 * k).toLocaleString('en-US'), 0, 0, 100 * U, RED));
-    calendar(540 * U, Y - 220 * U, .8, 'MONTH', String(1 + Math.floor(k * 23)), '');
+    const mo = 1 + Math.floor(k * 11), bal = 3000 * Math.pow(.99, mo);
+    bar(140 * U, Y - 760 * U, 800 * U, 80 * U, bal / 3000, RED);
+    at(540 * U, Y - 600 * U, 1, () => txt('$' + Math.round(bal).toLocaleString('en-US'), 0, 0, 100 * U, RED));
+    calendar(540 * U, Y - 220 * U, .8, 'MONTH', String(mo), '');
     max(540 * U, Y + 580 * U, .7, {blink: blinkAt(t, .5), mood: 'sad'});
   }],
   ['l04', t => {
