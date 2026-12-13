@@ -1,0 +1,46 @@
+{
+ "projekt": "owl-minimum-payment",
+ "thema": "Kreditkarten-Mindestzahlung",
+ "youtube_titel": "Paying The Minimum? $3,000 Takes 15 Years 💳 #shorts",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Paying the minimum on a three thousand dollar credit card can take you fifteen years."
+  },
+  {
+   "id": "l02",
+   "text": "At twenty two percent, the minimum is mostly interest, plus about one percent of what you owe."
+  },
+  {
+   "id": "l03",
+   "text": "So your balance barely moves. Month after month after month."
+  },
+  {
+   "id": "l04",
+   "text": "By the time it's gone, you've paid about forty four hundred dollars in interest."
+  },
+  {
+   "id": "l05",
+   "text": "That's more than the three thousand you actually spent. So what's the fix?"
+  },
+  {
+   "id": "l06",
+   "text": "Pay a fixed one hundred fifty dollars a month instead."
+  },
+  {
+   "id": "l07",
+   "text": "It's gone in just over two years, with under eight hundred dollars in interest."
+  },
+  {
+   "id": "l08",
+   "text": "The minimum keeps you paying. Always pay more than the minimum."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: minimum payment\n- Simulation: $3,000 balance, 22% APR, minimum payment = monthly interest + 1% of balance (floor $25), no new purchases → ~180 months (15 years), ~$4,433 total interest.\n- Fixed $150/month at 22% APR → 26 months, ~$771 interest (saves ~$3,662).\n- Average credit card APR ~21–23% in 2024/25 (Federal Reserve G.19, Bankrate). Minimum-payment formulas vary by issuer (often interest + 1%, or 2–3% of balance).\n- US card statements must show how long minimum-only repayment takes (CARD Act 2009).\n- Not financial advice.\n",
+ "beschreibung": "Paying only the minimum on a $3,000 credit card can take 15 years. 💳\n\nAt 22% APR, a typical minimum is the interest plus about 1% of the balance, so the balance barely moves. Paying minimum only, you'd pay about $4,433 in interest, more than the $3,000 you spent. Pay a fixed $150 a month instead: it's gone in 26 months with about $771 in interest.\n\n📊 Example: $3,000 at 22% APR, minimum = interest + 1% (min. $25), no new purchases; card terms vary. Not financial advice.\n\n👇 Do you pay more than the minimum?\n💬 Did you know it could take 15 years?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #creditcard #personalfinance #moneytips #debt #budgeting #savingmoney"
+}

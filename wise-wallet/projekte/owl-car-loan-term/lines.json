@@ -1,0 +1,56 @@
+[
+ {
+  "id": "l01",
+  "text": "That lower car payment could cost you almost five thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That lower car payment could cost you almost $5,000."
+ },
+ {
+  "id": "l02",
+  "text": "Take a thirty thousand dollar car loan at nine percent.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Take a $30,000 car loan at 9%."
+ },
+ {
+  "id": "l03",
+  "text": "Pay it off in four years, and it's about seven forty seven a month.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay it off in 4 years, and it's about $747 a month."
+ },
+ {
+  "id": "l04",
+  "text": "Stretch it to seven years, and the payment drops to four eighty three. Sounds better, right?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Stretch it to 7 years, and the payment drops to $483. Sounds better, right?"
+ },
+ {
+  "id": "l05",
+  "text": "But now you pay over ten thousand dollars in interest, instead of fifty eight hundred.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "But now you pay over $10,000 in interest, instead of 5,800."
+ },
+ {
+  "id": "l06",
+  "text": "That's forty seven hundred dollars extra, for the exact same car.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's $4,700 extra, for the exact same car."
+ },
+ {
+  "id": "l07",
+  "text": "And for years, the car can be worth less than what you still owe.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Pick the shortest loan you can afford, not the lowest payment.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

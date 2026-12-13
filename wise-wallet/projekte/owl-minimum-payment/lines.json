@@ -1,0 +1,56 @@
+[
+ {
+  "id": "l01",
+  "text": "Paying the minimum on a three thousand dollar credit card can take you fifteen years.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Paying the minimum on a $3,000 credit card can take you 15 years."
+ },
+ {
+  "id": "l02",
+  "text": "At twenty two percent, the minimum is mostly interest, plus about one percent of what you owe.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "At 22%, the minimum is mostly interest, plus about 1% of what you owe."
+ },
+ {
+  "id": "l03",
+  "text": "So your balance barely moves. Month after month after month.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "By the time it's gone, you've paid about forty four hundred dollars in interest.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "By the time it's gone, you've paid about $4,400 in interest."
+ },
+ {
+  "id": "l05",
+  "text": "That's more than the three thousand you actually spent. So what's the fix?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's more than the 3,000 you actually spent. So what's the fix?"
+ },
+ {
+  "id": "l06",
+  "text": "Pay a fixed one hundred fifty dollars a month instead.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay a fixed $150 a month instead."
+ },
+ {
+  "id": "l07",
+  "text": "It's gone in just over two years, with under eight hundred dollars in interest.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "It's gone in just over 2 years, with under $800 in interest."
+ },
+ {
+  "id": "l08",
+  "text": "The minimum keeps you paying. Always pay more than the minimum.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

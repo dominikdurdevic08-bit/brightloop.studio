@@ -1,0 +1,46 @@
+{
+ "projekt": "owl-car-loan-term",
+ "thema": "Auto-Kreditlaufzeit",
+ "youtube_titel": "That Lower Car Payment Costs You $4,710 More 🚗 #shorts",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "That lower car payment could cost you almost five thousand dollars."
+  },
+  {
+   "id": "l02",
+   "text": "Take a thirty thousand dollar car loan at nine percent."
+  },
+  {
+   "id": "l03",
+   "text": "Pay it off in four years, and it's about seven forty seven a month."
+  },
+  {
+   "id": "l04",
+   "text": "Stretch it to seven years, and the payment drops to four eighty three. Sounds better, right?"
+  },
+  {
+   "id": "l05",
+   "text": "But now you pay over ten thousand dollars in interest, instead of fifty eight hundred."
+  },
+  {
+   "id": "l06",
+   "text": "That's forty seven hundred dollars extra, for the exact same car."
+  },
+  {
+   "id": "l07",
+   "text": "And for years, the car can be worth less than what you still owe."
+  },
+  {
+   "id": "l08",
+   "text": "Pick the shortest loan you can afford, not the lowest payment."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: car loan term\n- Standard amortization math: $30,000 at 9% APR. 48 months: ~$747/month, total interest ~$5,834. 84 months: ~$483/month, total interest ~$10,544. Difference ~$4,710.\n- 9% is an illustrative rate (used-car loan rates in 2024/25 commonly ~7–14%, Experian State of the Automotive Finance Market); actual rates vary by credit.\n- Long loans + depreciation can leave a borrower owing more than the car is worth (\"negative equity\"/\"upside down\"), a widely reported risk (Edmunds, CFPB).\n- Not financial advice.\n",
+ "beschreibung": "That lower car payment could cost you $4,710 more. 🚗\n\nA $30,000 car loan at 9%: over 4 years you pay about $747/month and $5,834 in interest. Stretch it to 7 years and the payment drops to $483, but the interest jumps to $10,544. That's $4,710 extra for the exact same car, and for years you can owe more than the car is worth. Pick the shortest loan you can afford, not the lowest payment.\n\n📊 Example: $30,000 at 9% APR, standard amortization; your rate varies. Not financial advice.\n\n👇 How long is your car loan?\n💬 Would you take the lower payment?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #carloan #personalfinance #moneytips #carbuying #debt #budgeting"
+}
