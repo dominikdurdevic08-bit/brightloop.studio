@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "You got a four hundred dollar raise, and a year later you're just as broke. Why?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You got a $400 raise, and a year later you're just as broke. Why?"
+ },
+ {
+  "id": "l02",
+  "text": "It's called lifestyle creep. A bigger car payment, more takeout, one more subscription.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "Every raise quietly turns into new monthly bills. So your savings never grow.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Now try this instead. Save just half. Two hundred dollars a month, invested at seven percent.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Now try this instead. Save just half. $200 a month, invested at 7%."
+ },
+ {
+  "id": "l05",
+  "text": "In ten years, that's about thirty four thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "In 10 years, that's about $34,000."
+ },
+ {
+  "id": "l06",
+  "text": "Keep going for twenty years, and it grows past one hundred thousand.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Keep going for 20 years, and it grows past 100,000."
+ },
+ {
+  "id": "l07",
+  "text": "And you still get to enjoy the other half of every raise.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Next raise: send half to savings automatically, the day it starts.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

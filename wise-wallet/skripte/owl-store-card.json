@@ -1,0 +1,46 @@
+{
+ "projekt": "owl-store-card",
+ "thema": "Store-Kreditkarte (20 % Rabatt)",
+ "youtube_titel": "That 20% Off Could Cost You $117 💳 #shorts",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "That twenty percent off at checkout could cost you a hundred and seventeen dollars."
+  },
+  {
+   "id": "l02",
+   "text": "The cashier smiles: open our store card, and save twenty percent today."
+  },
+  {
+   "id": "l03",
+   "text": "Your five hundred dollar cart drops to four hundred. You saved a hundred. But here's the catch."
+  },
+  {
+   "id": "l04",
+   "text": "Store cards often charge around thirty percent interest. Way more than a normal card."
+  },
+  {
+   "id": "l05",
+   "text": "Pay twenty five dollars a month, and it takes you almost two years to pay it off."
+  },
+  {
+   "id": "l06",
+   "text": "That's about a hundred and seventeen dollars in interest. Your hundred dollar discount? Gone."
+  },
+  {
+   "id": "l07",
+   "text": "So here's the rule. Only take the deal if you pay the whole bill the first month."
+  },
+  {
+   "id": "l08",
+   "text": "Then the twenty percent is real money saved. Otherwise, just say no thanks."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: store credit card\n- Example: $500 cart, 20% sign-up discount → $400 charged to the store card (saved $100).\n- Retail/store credit cards average around 30% APR (Bankrate retail card study 2024: ~30.45% average; general cards ~21–23%, Federal Reserve G.19).\n- Simulation: $400 at 30% APR, fixed $25/month, no new purchases → 21 months, ~$117 interest (> $100 discount). Same balance paid $100/month → 5 months, ~$27 interest; paid in full on first statement → $0 interest (grace period).\n- Not financial advice.\n",
+ "beschreibung": "That 20% off at checkout could cost you $117. 💳\n\nOpen the store card, save 20% on a $500 cart: you pay $400 and save $100. But store cards often charge around 30% APR. Pay $25 a month and it takes about 21 months to clear, with roughly $117 in interest. The discount is gone. Only take the deal if you pay the full balance on the first bill.\n\n📊 Example: $400 at 30% APR, $25/month, no new purchases; card terms vary. Not financial advice.\n\n👇 Have you ever opened a store card for the discount?\n💬 Did you pay it off on the first bill?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #creditcard #storecard #personalfinance #moneytips #debt #budgeting"
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "l01",
+  "text": "That twenty percent off, right at checkout, could cost you a hundred and seventeen dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That 20% off, right at checkout, could cost you $117."
+ },
+ {
+  "id": "l02",
+  "text": "The cashier smiles: open our store card, and save twenty percent today.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The cashier smiles: open our store card, and save 20% today."
+ },
+ {
+  "id": "l03",
+  "text": "Your five hundred dollar cart drops to four hundred. You saved a hundred. But here's the catch.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Your $500 cart drops to $400. You saved $100. But here's the catch."
+ },
+ {
+  "id": "l04",
+  "text": "Store cards often charge around thirty percent interest. Way more than a normal card.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Store cards often charge around 30% interest. Way more than a normal card."
+ },
+ {
+  "id": "l05",
+  "text": "Pay twenty five dollars a month, and it takes you almost two years to pay it off.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay $25 a month, and it takes you almost 2 years to pay it off."
+ },
+ {
+  "id": "l06",
+  "text": "That's about a hundred and seventeen dollars in interest. Your hundred dollar discount? Gone.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's about $117 in interest. Your $100 discount? Gone."
+ },
+ {
+  "id": "l07",
+  "text": "So here's the rule. Only take the deal if you pay the whole bill the first month.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Then the twenty percent is real money saved. Otherwise, just say no thanks.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Then the 20% is real money saved. Otherwise, just say no thanks."
+ }
+]

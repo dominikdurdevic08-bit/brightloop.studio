@@ -1,0 +1,46 @@
+{
+ "projekt": "owl-lifestyle-creep",
+ "thema": "Lifestyle Creep (Gehaltserhöhung)",
+ "youtube_titel": "Your $400 Raise Vanished. Here's Where It Went 💸 #shorts",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "You got a four hundred dollar raise, and a year later you're just as broke. Why?"
+  },
+  {
+   "id": "l02",
+   "text": "It's called lifestyle creep. A bigger car payment, more takeout, one more subscription."
+  },
+  {
+   "id": "l03",
+   "text": "Every raise quietly turns into new monthly bills. So your savings never grow."
+  },
+  {
+   "id": "l04",
+   "text": "Now try this instead. Save just half. Two hundred dollars a month, invested at seven percent."
+  },
+  {
+   "id": "l05",
+   "text": "In ten years, that's about thirty four thousand dollars."
+  },
+  {
+   "id": "l06",
+   "text": "Keep going for twenty years, and it grows past one hundred thousand."
+  },
+  {
+   "id": "l07",
+   "text": "And you still get to enjoy the other half of every raise."
+  },
+  {
+   "id": "l08",
+   "text": "Next raise: send half to savings automatically, the day it starts."
+  }
+ ],
+ "quellen_und_fakten": "# Facts: lifestyle creep\n- \"Lifestyle creep/inflation\": spending rises with income, so savings rate stays flat (common personal-finance term, e.g. Investopedia).\n- Example: raise of $400/month; save half = $200/month.\n- Future value, 7% nominal annual return compounded monthly, deposits monthly: 10 years (120 deposits) ≈ $34,617; 20 years (240) ≈ $104,185. Illustrative only; returns are not guaranteed (7% ≈ long-run stock market average after inflation-ish assumption commonly used).\n- Not financial advice.\n",
+ "beschreibung": "You got a $400 raise, and a year later you're just as broke. 💸\n\nIt's called lifestyle creep: a bigger car payment, more takeout, one more subscription, and every raise turns into new monthly bills. Save just half instead: $200 a month at 7% grows to about $34,600 in 10 years and past $100,000 in 20. And you still enjoy the other half.\n\n📊 Example: $200/month, 7% yearly return, monthly compounding; returns are not guaranteed. Not financial advice.\n\n👇 Where did your last raise go?\n💬 Would you save half of your next one?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #lifestylecreep #personalfinance #moneytips #saving #investing #budgeting"
+}
