@@ -1,0 +1,55 @@
+[
+ {
+  "id": "l01",
+  "text": "Put Christmas on a credit card, and that thousand dollars can cost you two hundred fifty seven dollars more.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Put Christmas on a credit card, and that $1,000 can cost you $257 more."
+ },
+ {
+  "id": "l02",
+  "text": "Gifts, food, travel. It all goes on the card in December. And the bill shows up in January.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l03",
+  "text": "The average card charges around twenty two percent interest. So what happens if you pay fifty dollars a month?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "The average card charges around 22% interest. So what happens if you pay $50 a month?"
+ },
+ {
+  "id": "l04",
+  "text": "It takes over two years to pay it off. Twenty six months of bills, for one Christmas.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "It takes over 2 years to pay it off. 26 months of bills, for one Christmas."
+ },
+ {
+  "id": "l05",
+  "text": "And you pay about two hundred fifty seven dollars in interest. That's a whole extra gift, for the bank.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "And you pay about $257 in interest. That's a whole extra gift, for the bank."
+ },
+ {
+  "id": "l06",
+  "text": "Pay a hundred a month instead? Twelve months, and about a hundred fifteen dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay $100 a month instead? 12 months, and about $115."
+ },
+ {
+  "id": "l07",
+  "text": "Best move: set a budget now, and only spend what you can pay off in January.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Then January's bill is paid in full, and the bank gets nothing.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

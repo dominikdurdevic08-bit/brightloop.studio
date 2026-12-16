@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l01",
+  "text": "A four hundred dollar payday loan can cost you sixty dollars in just two weeks.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "A $400 payday loan can cost you $60 in just 2 weeks."
+ },
+ {
+  "id": "l02",
+  "text": "Sounds small? A typical fee is fifteen dollars for every hundred you borrow.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Sounds small? A typical fee is $15 for every $100 you borrow."
+ },
+ {
+  "id": "l03",
+  "text": "But that's for only fourteen days. Over a full year, that's almost four hundred percent interest.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "But that's for only 14 days. Over a full year, that's almost 400% interest."
+ },
+ {
+  "id": "l04",
+  "text": "A normal credit card? Around twenty two percent.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "A normal credit card? Around 22%."
+ },
+ {
+  "id": "l05",
+  "text": "And most people can't repay in two weeks. So they roll it over, and pay another sixty.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "And most people can't repay in 2 weeks. So they roll it over, and pay another $60."
+ },
+ {
+  "id": "l06",
+  "text": "Five fees in a row, and you've paid three hundred dollars, and you still owe the full four hundred.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "5 fees in a row, and you've paid $300, and you still owe the full $400."
+ },
+ {
+  "id": "l07",
+  "text": "Better: ask your employer for a pay advance, or a credit union for a small loan, capped at twenty eight percent.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Better: ask your employer for a pay advance, or a credit union for a small loan, capped at 28%."
+ },
+ {
+  "id": "l08",
+  "text": "Even that beats four hundred percent by a mile.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Even that beats 400% by a mile."
+ }
+]
