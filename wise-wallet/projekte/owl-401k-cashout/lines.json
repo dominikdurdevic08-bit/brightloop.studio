@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l01",
+  "text": "Cash out a ten thousand dollar four oh one k early, and you could lose three thousand two hundred on the spot.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Cash out a $10,000 401k early, and you could lose $3,200 on the spot."
+ },
+ {
+  "id": "l02",
+  "text": "How? First, a ten percent penalty if you're under fifty nine and a half. That's one thousand gone.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "How? First, a 10% penalty if you're under 59 and a half. That's 1,000 gone."
+ },
+ {
+  "id": "l03",
+  "text": "Then it's taxed as income. In the twenty two percent bracket, that's another two thousand two hundred.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Then it's taxed as income. In the 22% bracket, that's another 2,200."
+ },
+ {
+  "id": "l04",
+  "text": "So your ten thousand shrinks to about six thousand eight hundred. But that's not even the worst part.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "So your 10,000 shrinks to about 6,800. But that's not even the worst part."
+ },
+ {
+  "id": "l05",
+  "text": "Left alone at seven percent a year, that ten thousand could grow to about seventy six thousand in thirty years.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Left alone at 7% a year, that 10,000 could grow to about 76,000 in 30 years."
+ },
+ {
+  "id": "l06",
+  "text": "So that quick cash really costs your future self almost seventy thousand dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "So that quick cash really costs your future self almost $70,000."
+ },
+ {
+  "id": "l07",
+  "text": "Need money fast? Check your emergency fund, or a four oh one k loan first.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Need money fast? Check your emergency fund, or a 401k loan first."
+ },
+ {
+  "id": "l08",
+  "text": "And let the rest keep growing for you.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "And let the rest keep growing for you."
+ }
+]
