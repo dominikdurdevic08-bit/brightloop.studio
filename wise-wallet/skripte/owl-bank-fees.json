@@ -1,0 +1,47 @@
+{
+ "projekt": "owl-bank-fees",
+ "thema": "Kontoführungsgebühren",
+ "youtube_titel": "Your Bank Takes $144 a Year Just to Hold Your Money 🏦 #shorts",
+ "geplant": "2026-12-26T13:30:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Your bank could be charging you twelve dollars a month, just to hold your money."
+  },
+  {
+   "id": "l02",
+   "text": "It's called a monthly maintenance fee, and many big banks charge around twelve dollars on basic checking."
+  },
+  {
+   "id": "l03",
+   "text": "It comes out quietly every month, so most people never even notice it."
+  },
+  {
+   "id": "l04",
+   "text": "That's one hundred forty four dollars a year. Over ten years, fourteen hundred forty."
+  },
+  {
+   "id": "l05",
+   "text": "Fourteen hundred dollars, for an account that pays you almost nothing. So how do you stop it?"
+  },
+  {
+   "id": "l06",
+   "text": "Most banks drop the fee if you set up direct deposit, or keep a minimum balance. Just ask."
+  },
+  {
+   "id": "l07",
+   "text": "Or switch to free checking. Many online banks charge no monthly fee at all."
+  },
+  {
+   "id": "l08",
+   "text": "Check your statement tonight. That money is yours."
+  }
+ ],
+ "quellen_und_fakten": "siehe projekte/owl-bank-fees/FACTS.md",
+ "beschreibung": "Your bank could be charging you $12 a month just to hold your money. 🏦\n\nMany big banks charge a monthly maintenance fee of around $12 on basic checking. It comes out quietly, so most people never notice: that's $144 a year and $1,440 over 10 years, for an account that pays almost no interest. Most banks waive the fee with direct deposit or a minimum balance, so just ask. Or switch to free checking: many online banks charge no monthly fee at all.\n\n📊 Example: $12/month fee; fees and waiver rules vary by bank. Not financial advice.\n\n👇 Does your bank charge you a monthly fee?\n💬 Did you know you can get it waived?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #bankfees #personalfinance #moneytips #banking #budgeting #savingmoney"
+}

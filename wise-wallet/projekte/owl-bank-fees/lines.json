@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "Your bank could be charging you twelve dollars a month, just to hold your money.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Your bank could be charging you $12 a month, just to hold your money."
+ },
+ {
+  "id": "l02",
+  "text": "It's called a monthly maintenance fee, and many big banks charge around twelve dollars on basic checking.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "It's called a monthly maintenance fee, and many big banks charge around $12 on basic checking."
+ },
+ {
+  "id": "l03",
+  "text": "It comes out quietly every month, so most people never even notice it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "That's one hundred forty four dollars a year. Over ten years, fourteen hundred forty.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's $144 a year. Over 10 years, $1,440."
+ },
+ {
+  "id": "l05",
+  "text": "Fourteen hundred dollars, for an account that pays you almost nothing. So how do you stop it?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$1,400, for an account that pays you almost nothing. So how do you stop it?"
+ },
+ {
+  "id": "l06",
+  "text": "Most banks drop the fee if you set up direct deposit, or keep a minimum balance. Just ask.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Or switch to free checking. Many online banks charge no monthly fee at all.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Check your statement tonight. That money is yours.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
