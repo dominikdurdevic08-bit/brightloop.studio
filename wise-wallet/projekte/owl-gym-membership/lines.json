@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "That gym membership you haven't used since summer? It costs you six hundred dollars a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That gym membership you haven't used since summer? It costs you $600 a year."
+ },
+ {
+  "id": "l02",
+  "text": "Fifty dollars a month leaves your account automatically, whether you go or not.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$50 a month leaves your account automatically, whether you go or not."
+ },
+ {
+  "id": "l03",
+  "text": "It's automatic, so you forget it's even there, and the gym keeps charging.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "Over ten years, that's six thousand dollars, for a card in your wallet.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Over 10 years, that's $6,000, for a card in your wallet."
+ },
+ {
+  "id": "l05",
+  "text": "Invested instead, at seven percent, those fifty dollars a month could grow to about eighty six hundred. So what do you do?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Invested instead, at 7%, those $50 a month could grow to about $8,600. So what do you do?"
+ },
+ {
+  "id": "l06",
+  "text": "Check when you last went. If it's more than a month, cancel it, or ask to freeze it.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Planning a fresh start in January? Try a cheaper gym, or free workouts at home first.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Your money should work out harder than you do.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
