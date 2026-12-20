@@ -1,0 +1,47 @@
+{
+ "projekt": "owl-late-fee",
+ "thema": "Kreditkarten-Verspätungsgebühr",
+ "youtube_titel": "One Late Payment Costs You $35 (and Your Credit Score) 💸 #shorts",
+ "geplant": "2026-12-28T14:30:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "Pay your credit card just three days late, and it can cost you thirty five dollars."
+  },
+  {
+   "id": "l02",
+   "text": "Miss it again, and it's another thirty five, plus interest on the whole balance."
+  },
+  {
+   "id": "l03",
+   "text": "Four slips in a year? That's one hundred forty dollars, just for forgetting a date."
+  },
+  {
+   "id": "l04",
+   "text": "Worse, at thirty days late, it can be reported to the credit bureaus, and your score can drop."
+  },
+  {
+   "id": "l05",
+   "text": "A lower score means higher rates on your next car loan or apartment. So what do you do?"
+  },
+  {
+   "id": "l06",
+   "text": "Set autopay for at least the minimum, so you're never late."
+  },
+  {
+   "id": "l07",
+   "text": "Then move your due date to a few days after payday, and pay the rest by hand."
+  },
+  {
+   "id": "l08",
+   "text": "Your money should never pay for your memory."
+  }
+ ],
+ "quellen_und_fakten": "siehe projekte/owl-late-fee/FACTS.md",
+ "beschreibung": "Pay your credit card just 3 days late, and it can cost you $35. 💸\n\nMiss it again and it's another $35 plus interest. Four slips a year is $140, just for forgetting a date. At 30 days late it can be reported to the credit bureaus and your score can drop, which means higher rates on your next car loan or apartment. Set autopay for at least the minimum, then move your due date to a few days after payday and pay the rest by hand.\n\n📊 Example: $35 late fee; fees and terms vary by card. Not financial advice.\n\n👇 Have you ever paid a late fee?\n💬 Do you use autopay?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #creditcard #latefee #personalfinance #moneytips #creditscore #budgeting"
+}

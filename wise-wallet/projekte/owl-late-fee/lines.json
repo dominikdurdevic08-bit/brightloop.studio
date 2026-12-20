@@ -1,0 +1,53 @@
+[
+ {
+  "id": "l01",
+  "text": "Pay your credit card just three days late, and it can cost you thirty five dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Pay your credit card just 3 days late, and it can cost you $35."
+ },
+ {
+  "id": "l02",
+  "text": "Miss it again, and it's another thirty five, plus interest on the whole balance.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Miss it again, and it's another $35, plus interest on the whole balance."
+ },
+ {
+  "id": "l03",
+  "text": "Four slips in a year? That's one hundred forty dollars, just for forgetting a date.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Four slips in a year? That's $140, just for forgetting a date."
+ },
+ {
+  "id": "l04",
+  "text": "Worse, at thirty days late, it can be reported to the credit bureaus, and your score can drop.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "A lower score means higher rates on your next car loan or apartment. So what do you do?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Set autopay for at least the minimum, so you're never late.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Then move your due date to a few days after payday, and pay the rest by hand.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Your money should never pay for your memory.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
