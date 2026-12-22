@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "That eighty dollar warranty at checkout? You'll probably never use it.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That $80 warranty at checkout? You'll probably never use it."
+ },
+ {
+  "id": "l02",
+  "text": "On a four hundred dollar gadget, that's twenty percent extra.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "On a $400 gadget, that's 20% extra."
+ },
+ {
+  "id": "l03",
+  "text": "And the maker's warranty usually covers defects for the first year anyway.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l04",
+  "text": "So you may be paying for protection you already have. Now what?",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Some credit cards even add extra warranty time for free. Check yours.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l06",
+  "text": "Then put that eighty dollars in savings instead.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Then put that $80 in savings instead."
+ },
+ {
+  "id": "l07",
+  "text": "Skip it five times, and you've got four hundred dollars for repairs.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Skip it 5 times, and you've got $400 for repairs."
+ },
+ {
+  "id": "l08",
+  "text": "Be your own warranty.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

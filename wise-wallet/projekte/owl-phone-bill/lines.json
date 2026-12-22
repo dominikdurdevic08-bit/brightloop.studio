@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l01",
+  "text": "Your phone bill could be eating five hundred forty dollars a year.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Your phone bill could be eating $540 a year."
+ },
+ {
+  "id": "l02",
+  "text": "Say you pay seventy dollars a month. Some smaller carriers sell a plan for twenty five.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Say you pay $70 a month. Some smaller carriers sell a plan for $25."
+ },
+ {
+  "id": "l03",
+  "text": "That's forty five dollars gone, every single month. For what?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That's $45 gone, every single month. For what?"
+ },
+ {
+  "id": "l04",
+  "text": "Many of those cheap carriers run on the same big networks.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l05",
+  "text": "Invest that forty five a month at seven percent, and in ten years it could be nearly seven thousand eight hundred dollars.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Invest that $45 a month at 7%, and in 10 years it could be nearly $7,800."
+ },
+ {
+  "id": "l06",
+  "text": "So check how much data you really used last month.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l07",
+  "text": "Then compare prepaid plans. You can usually keep your number.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Same calls, smaller bill.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]
