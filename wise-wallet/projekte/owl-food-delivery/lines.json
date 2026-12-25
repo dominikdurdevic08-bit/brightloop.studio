@@ -1,0 +1,56 @@
+[
+ {
+  "id": "l01",
+  "text": "That twelve dollar burger just cost you twenty four.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "That $12 burger just cost you $24."
+ },
+ {
+  "id": "l02",
+  "text": "You ordered it on an app. And here's where the other twelve went.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "You ordered it on an app. And here's where the other $12 went."
+ },
+ {
+  "id": "l03",
+  "text": "Two dollars, because the menu price is often higher in the app.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$2, because the menu price is often higher in the app."
+ },
+ {
+  "id": "l04",
+  "text": "Six more for delivery and service fees. And four for the tip.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "$6 more for delivery and service fees. And $4 for the tip."
+ },
+ {
+  "id": "l05",
+  "text": "Order like that twice a week, and it's over twelve hundred dollars a year. Just the extras.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Order like that twice a week, and it's over $1,200 a year. Just the extras."
+ },
+ {
+  "id": "l06",
+  "text": "Invest that money at seven percent instead, and in ten years it could be around eighteen thousand.",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "asr": "Invest that money at 7% instead, and in 10 years it could be around $18,000."
+ },
+ {
+  "id": "l07",
+  "text": "So do you have to quit? No. Order directly, and pick it up yourself.",
+  "voice": "am_michael",
+  "speed": 1.0
+ },
+ {
+  "id": "l08",
+  "text": "Same burger. Half the price.",
+  "voice": "am_michael",
+  "speed": 1.0
+ }
+]

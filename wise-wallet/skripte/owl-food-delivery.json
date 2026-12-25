@@ -1,0 +1,47 @@
+{
+ "projekt": "owl-food-delivery",
+ "thema": "Liefer-App-Aufschlag",
+ "youtube_titel": "Your $12 Burger Just Cost You $24 🍔",
+ "geplant": "2026-12-31T16:00:00+01:00",
+ "stimme": {
+  "modell": "Kokoro-82M v1.0 (ONNX)",
+  "stimme": "am_michael",
+  "tempo": 1.0
+ },
+ "sprechtext": [
+  {
+   "id": "l01",
+   "text": "That twelve dollar burger just cost you twenty four."
+  },
+  {
+   "id": "l02",
+   "text": "You ordered it on an app. And here's where the other twelve went."
+  },
+  {
+   "id": "l03",
+   "text": "Two dollars, because the menu price is often higher in the app."
+  },
+  {
+   "id": "l04",
+   "text": "Six more for delivery and service fees. And four for the tip."
+  },
+  {
+   "id": "l05",
+   "text": "Order like that twice a week, and it's over twelve hundred dollars a year. Just the extras."
+  },
+  {
+   "id": "l06",
+   "text": "Invest that money at seven percent instead, and in ten years it could be around eighteen thousand."
+  },
+  {
+   "id": "l07",
+   "text": "So do you have to quit? No. Order directly, and pick it up yourself."
+  },
+  {
+   "id": "l08",
+   "text": "Same burger. Half the price."
+  }
+ ],
+ "quellen_und_fakten": "siehe projekte/owl-food-delivery/FACTS.md",
+ "beschreibung": "That $12 burger just cost you $24. 🍔\n\nOrdered on an app: about $2 more because menu prices are often higher there, $6 in delivery and service fees, and a $4 tip. Do that twice a week and the extras alone are $1,248 a year. Invested at 7% instead, that money could grow to around $18,000 in 10 years. You don't have to quit: order directly from the restaurant and pick it up yourself.\n\n📊 Example prices; fees and markups vary by app and restaurant. 7% yearly return, monthly compounding, not guaranteed. Not financial advice.\n\n👇 How often do you order in each week?\n💬 Delivery or pickup?\n\n🔔 Follow Wise Wallet for money explained in under a minute.\n\n#shorts #fooddelivery #personalfinance #moneytips #budgeting #savingmoney"
+}
